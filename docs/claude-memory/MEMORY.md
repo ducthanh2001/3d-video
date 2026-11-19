@@ -15,3 +15,18 @@
 - [Episode: Pressure makes diamonds](episode-pressure-diamonds.md) — approved 2-lane film (penalty/coal/exam/anvil/interview), files, next: thumbnail + parts
 - [Object scene rules](object-scene-rules.md) — object-only scenes must show the title's transformation, readable in B&W, clever; rejected list
 - [Scene drawing lessons](scene-drawing-lessons.md) — football pitch like EQhrPwTjhBI, exam room side view, stress vs focus, self-review + keep only latest stills
+- [Competitor film craft](competitor-film-craft.md) — rea-video breakdown of 5 hits: 5-10 s vignettes, static stage camera + one camera trick each, repeated action + counter, F-major ~95/126 BPM bed, 1-5 SFX; recent shift: two lanes rarer, 7 comparison devices mixed per film
+- [Viewer comprehension](viewer-comprehension.md) — each scene must read instantly: no detached metaphors; thought bubbles + WAITS/STARTS tags all film; self-check meaning per scene
+- [Competitor breakout formula](competitor-breakout-formula.md) — their first 25 shorts got 6-13k too; breakout = 6-8 independent quote-flip vignettes (line 1 → object flips on line 2); why 'Your idea won't wait' stalled at 1.4k
+- [Escalation arc](escalation-arc.md) — vignettes as a rising climb: conflict hook at 0 s, fast→slow-mo flips, harder camera punch each scene, new transition every cut, title climax last
+- [Thumbnail before->after](thumbnail-before-after.md) — Shorts thumbs = top BEFORE / bottom AFTER panels, one huge word each (DAY 1 -> DAY 300), not payoff only
+- [Emotion burst](emotion-burst.md) — user: B&W black-stage = boring; each flip must burst with real light/colour in its own lit set, end on a high
+- [Competitor reveals](competitor-reveals.md) — their object metaphors + camera reveals (arrows 'luck', lightbulb of 99 papers, dig-down); Monday/tomorrow/calendar ideas already used
+- [Retention keys](retention-keys.md) — our stayed% vs views table (≤62% dies, ≥70% gets pushed) + the 6 things every pushed short had
+- [Channel used motifs](channel-used-motifs.md) — settings our own episodes already used (boxing, rocket, gym, phones…) + measured vignette lengths
+- [Winning formula 1M](winning-formula-1m.md) — consolidated 9-point checklist from our 15-29K hits + competitor 355K-4.7M (mocking underdog, twist every 2-3 s, object quickies, warm crowd payoff)
+- [No repeated shake](no-repeated-shake.md) — user: shakes on every failure beat are unpleasant; steady fails, one mild shake at the payoff only
+- [Competitor 2M structure](competitor-2m-structure.md) — newest 2M+ hits: 3-4 vignettes, title concept last + longest (domino 15 s), blue past-self ghost, labelled enemy team, focus blur
+- [Twist per scene](twist-per-scene.md) — user: linear try/fail/succeed = ordinary; each scene needs an unexpected on-title camera reveal, different twist type each, one shake at the peak
+- [Competitor mindframe](competitor-mindframe.md) — @mindframeanim 18M/19M: ONE continuous contest scene, question title on top, trait lanes + counters + red-keyword thoughts, 'WHICH ONE ARE YOU?' ending
+- [No blackout time cards](no-blackout-time-cards.md) — user: black 'N DAYS LATER' cards stall the rhythm; use on-scene time-lapse (rolling DAY counter, day/night sweep, counters ticking)

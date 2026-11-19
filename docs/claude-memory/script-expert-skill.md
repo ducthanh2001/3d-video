@@ -16,3 +16,6 @@ Upstream repos were NOT installed as-is; clones only in the session scratchpad.
 
 **How to apply:** run it on every new script and on titles/descriptions before showing the user, together with
 [[shorts-craft-skill]] (camera/motion/acting) and the user-level review-kich-ban scorecard.
+
+Also in the project (2026-11-12): video-ai/.claude/skills/review-kich-ban (user-level skill copied in) and
+video-ai/.claude/skills/rea-video (video breakdown, Apache-2.0; see its LOCAL-SETUP.md; used for [[competitor-film-craft]]).

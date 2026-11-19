@@ -60,3 +60,31 @@ high-median themes; see [[competitor-format]] for ideas already used and [[stick
 
 2026-11-12: WORK SMART (lever/escalator/paint/maze/dominoes) 61.4% stayed, avg 0:24 of 0:34, ~1.1k views in 22 h (~2k later).
 Retention after the first second is fine; the gap to SAME HOURS (70% stayed, 16k) is the first second, so fix frame 0 + title.
+
+2026-11-15: "BE SO GOOD THEY CAN'T IGNORE YOU." (sogood v3, 25 s, 5 quote-flip vignettes with YOU, dark juggler hook) — posted the
+evening of 2026-11-14: ~4k views by 14:00 the next day, stayed-to-watch 70%, avg view 0:24 of 0:25 (~96%). It is the 2nd best result
+after SAME HOURS and has the best average view duration so far. It still did not break out. Open questions: likes, shares and subs per
+view; whether the feed is still pushing or has gone flat; whether looping (>100% avg viewed) is the missing signal. The 3 phone parts
+(7.2 / 10.1 / 9.2 s, out/sogood/parts) are not posted yet.
+
+**2026-11-15, BREAKOUT: "Be so good they can't ignore you."** (sogood v3, posted the evening of 2026-11-14)
+- **First day:** ~20.9K views in ~24 h, the best ever, beating SAME HOURS 16K.
+- **Still being pushed:** 2,759 views in the last 60 min, curve still rising. 2.6K of 2.7K come from the Shorts feed.
+- **Stayed to watch:** 80.3%, up from 70% at 4K views.
+- **Engagement:** 526 likes (~2.5%), +46 subs (most from one video). 86.2 h watch time, i.e. the average view fell to ~15 s as it reached colder audiences.
+- **User's own thumbnail:** "WORK IN DARK / SHINE IN LIGHT".
+
+**Lesson:** the 4K at 18 h was not the ceiling. A high stayed-rate (70–80%) gets pushed in waves, so wait before judging.
+
+**The formula that won** (see [[escalation-arc]]):
+- conflict hook at frame 0 (a juggler the street ignores)
+- one YOU rule all film, literal scenes
+- the arena lights banging on at the music drop
+- 25 s, 5 quote-flip vignettes
+
+**Advice given:** don't edit the video; post the next episode (days v6) within a day to ride the momentum; hold the 3 phone parts of sogood until its curve flattens.
+
+**2026-11-16/17 public counts:**
+- Work hard in silence (99F formula, 34 s) — 26K public; Studio at 22 h showed 28.9K, +84 subs, 142.6 h of watch time (avg about 17.8 s), 677 views/60 min.
+- Days v6 — 15K.
+- Be so good — 25K.

@@ -60,6 +60,28 @@ import { PressureFrames, PRESSURE_FRAMES } from "./episodes/pressure/Frames";
 import { Pressure2Frames, PRESSURE2_FRAMES } from "./episodes/pressure/Frames2";
 import { Pressure3Frames, PRESSURE3_FRAMES } from "./episodes/pressure/Frames3";
 import { PressureFilm, PRESSURE_FILM_FRAMES } from "./episodes/pressure/Film";
+import { IdeaTest, IDEA_TEST_FRAMES } from "./episodes/idea/Test";
+import { IdeaFilm, IdeaThumb, IDEA_FILM_FRAMES } from "./episodes/idea/Film";
+import { SoGoodFilm, SoGoodThumb, SOGOOD_FILM_FRAMES } from "./episodes/sogood/Film";
+import { SoGoodRise, SOGOOD_RISE_FRAMES } from "./episodes/sogood/Film2";
+import { SoGoodV3, SOGOOD_V3_FRAMES, SoGoodPart, partLen } from "./episodes/sogood/Film3";
+import { SoGoodThumb1, SoGoodThumb2, SoGoodThumb3 } from "./episodes/sogood/thumbs";
+import { Days2Film, DAYS2_FRAMES, Days2Part, days2PartLen } from "./episodes/days2/Film";
+import { Days2Thumb } from "./episodes/days2/Thumb";
+import { SilenceFilm, SilenceTest, SILENCE_FRAMES, SilencePart, silPartLen } from "./episodes/silence/Film";
+import { SilenceThumb, SilenceThumbB, SilenceThumbC } from "./episodes/silence/Thumb";
+import { DoubtersFilm, DoubtersTest, DoubtersPart, DOUBTERS_FRAMES, dbPartLen } from "./episodes/doubters/Film";
+import { SCENES as DB_SC } from "./episodes/doubters/common";
+import { DoubtersThumb } from "./episodes/doubters/Thumb";
+import { ExpertFilm, ExpertTest, ExpertPart, EXPERT_FRAMES, exPartLen } from "./episodes/expert/Film";
+import { SCENES as EX_SC } from "./episodes/expert/common";
+import { ExpertThumb } from "./episodes/expert/Thumb";
+import { GapFilm, GapPart, GAP_FRAMES, GAP_PARTS } from "./episodes/gap/Film";
+import { GapThumb } from "./episodes/gap/Thumb";
+import { SCENES as SIL_SC } from "./episodes/silence/common";
+import { SceneTest } from "./episodes/days2/Test";
+import { SCENES as D2_SCENES } from "./episodes/days2/common";
+import { DaysFilm, DaysThumb, DAYS_FILM_FRAMES } from "./episodes/days/Film";
 import { UsaFrames, USA_FRAMES } from "./episodes/usa/Frames";
 import { PaydayBoard, PAYDAY_KEYS } from "./episodes/payday/Board";
 import { PaydayFilm, PAYDAY_FRAMES } from "./episodes/payday/Film";
@@ -105,6 +127,65 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="Pressure2Frames" component={Pressure2Frames} durationInFrames={PRESSURE2_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="Pressure3Frames" component={Pressure3Frames} durationInFrames={PRESSURE3_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="PressureFilm" component={PressureFilm} durationInFrames={PRESSURE_FILM_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="IdeaTest" component={IdeaTest} durationInFrames={IDEA_TEST_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="IdeaFilm" component={IdeaFilm} durationInFrames={IDEA_FILM_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="IdeaThumb" component={IdeaThumb} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="SoGoodFilm" component={SoGoodFilm} durationInFrames={SOGOOD_FILM_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="SoGoodThumb" component={SoGoodThumb} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="SoGoodRise" component={SoGoodRise} durationInFrames={SOGOOD_RISE_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="SoGoodV3" component={SoGoodV3} durationInFrames={SOGOOD_V3_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="SoGoodPart1" component={SoGoodPart} defaultProps={{ part: 0 }} durationInFrames={partLen(0)} fps={30} width={1080} height={1920} />
+      <Composition id="SoGoodPart2" component={SoGoodPart} defaultProps={{ part: 1 }} durationInFrames={partLen(1)} fps={30} width={1080} height={1920} />
+      <Composition id="SoGoodPart3" component={SoGoodPart} defaultProps={{ part: 2 }} durationInFrames={partLen(2)} fps={30} width={1080} height={1920} />
+      <Composition id="Days2Part1" component={Days2Part} defaultProps={{ part: 0 }} durationInFrames={days2PartLen(0)} fps={30} width={1080} height={1920} />
+      <Composition id="Days2Part2" component={Days2Part} defaultProps={{ part: 1 }} durationInFrames={days2PartLen(1)} fps={30} width={1080} height={1920} />
+      <Composition id="Days2Part3" component={Days2Part} defaultProps={{ part: 2 }} durationInFrames={days2PartLen(2)} fps={30} width={1080} height={1920} />
+      <Composition id="Days2Thumb" component={Days2Thumb} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="SilencePart1" component={SilencePart} defaultProps={{ part: 0 }} durationInFrames={silPartLen(0)} fps={30} width={1080} height={1920} />
+      <Composition id="SilencePart2" component={SilencePart} defaultProps={{ part: 1 }} durationInFrames={silPartLen(1)} fps={30} width={1080} height={1920} />
+      <Composition id="SilencePart3" component={SilencePart} defaultProps={{ part: 2 }} durationInFrames={silPartLen(2)} fps={30} width={1080} height={1920} />
+      <Composition id="SilenceThumb" component={SilenceThumb} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="SilenceThumbB" component={SilenceThumbB} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="SilenceThumbC" component={SilenceThumbC} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="DoubtersThumb" component={DoubtersThumb} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="GapThumb" component={GapThumb} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="GapFilm" component={GapFilm} durationInFrames={GAP_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="GapPart1" component={GapPart} defaultProps={{ part: 0 }} durationInFrames={GAP_PARTS[0][1] - GAP_PARTS[0][0]} fps={30} width={1080} height={1920} />
+      <Composition id="GapPart2" component={GapPart} defaultProps={{ part: 1 }} durationInFrames={GAP_PARTS[1][1] - GAP_PARTS[1][0]} fps={30} width={1080} height={1920} />
+      <Composition id="GapPart3" component={GapPart} defaultProps={{ part: 2 }} durationInFrames={GAP_PARTS[2][1] - GAP_PARTS[2][0]} fps={30} width={1080} height={1920} />
+      <Composition id="ExpertThumb" component={ExpertThumb} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="ExpertFilm" component={ExpertFilm} durationInFrames={EXPERT_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="EX1" component={ExpertTest} defaultProps={{ k: 0 }} durationInFrames={EX_SC[0].len} fps={30} width={1080} height={1920} />
+      <Composition id="EX2" component={ExpertTest} defaultProps={{ k: 1 }} durationInFrames={EX_SC[1].len} fps={30} width={1080} height={1920} />
+      <Composition id="EX3" component={ExpertTest} defaultProps={{ k: 2 }} durationInFrames={EX_SC[2].len} fps={30} width={1080} height={1920} />
+      <Composition id="ExpertPart1" component={ExpertPart} defaultProps={{ part: 0 }} durationInFrames={exPartLen(0)} fps={30} width={1080} height={1920} />
+      <Composition id="ExpertPart2" component={ExpertPart} defaultProps={{ part: 1 }} durationInFrames={exPartLen(1)} fps={30} width={1080} height={1920} />
+      <Composition id="ExpertPart3" component={ExpertPart} defaultProps={{ part: 2 }} durationInFrames={exPartLen(2)} fps={30} width={1080} height={1920} />
+      <Composition id="DoubtersFilm" component={DoubtersFilm} durationInFrames={DOUBTERS_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="DB1" component={DoubtersTest} defaultProps={{ k: 0 }} durationInFrames={DB_SC[0].len} fps={30} width={1080} height={1920} />
+      <Composition id="DB2" component={DoubtersTest} defaultProps={{ k: 1 }} durationInFrames={DB_SC[1].len} fps={30} width={1080} height={1920} />
+      <Composition id="DB3" component={DoubtersTest} defaultProps={{ k: 2 }} durationInFrames={DB_SC[2].len} fps={30} width={1080} height={1920} />
+      <Composition id="DB4" component={DoubtersTest} defaultProps={{ k: 3 }} durationInFrames={DB_SC[3].len} fps={30} width={1080} height={1920} />
+      <Composition id="DoubtersPart1" component={DoubtersPart} defaultProps={{ part: 0 }} durationInFrames={dbPartLen(0)} fps={30} width={1080} height={1920} />
+      <Composition id="DoubtersPart2" component={DoubtersPart} defaultProps={{ part: 1 }} durationInFrames={dbPartLen(1)} fps={30} width={1080} height={1920} />
+      <Composition id="DoubtersPart3" component={DoubtersPart} defaultProps={{ part: 2 }} durationInFrames={dbPartLen(2)} fps={30} width={1080} height={1920} />
+      <Composition id="SilenceFilm" component={SilenceFilm} durationInFrames={SILENCE_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="SIL1" component={SilenceTest} defaultProps={{ k: 0 }} durationInFrames={SIL_SC[0].len} fps={30} width={1080} height={1920} />
+      <Composition id="SIL2" component={SilenceTest} defaultProps={{ k: 1 }} durationInFrames={SIL_SC[1].len} fps={30} width={1080} height={1920} />
+      <Composition id="SIL3" component={SilenceTest} defaultProps={{ k: 2 }} durationInFrames={SIL_SC[2].len} fps={30} width={1080} height={1920} />
+      <Composition id="SIL4" component={SilenceTest} defaultProps={{ k: 3 }} durationInFrames={SIL_SC[3].len} fps={30} width={1080} height={1920} />
+      <Composition id="Days2Film" component={Days2Film} durationInFrames={DAYS2_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="D2S1" component={SceneTest} defaultProps={{ k: 0 }} durationInFrames={D2_SCENES[0].len} fps={30} width={1080} height={1920} />
+      <Composition id="D2S2" component={SceneTest} defaultProps={{ k: 1 }} durationInFrames={D2_SCENES[1].len} fps={30} width={1080} height={1920} />
+      <Composition id="D2S3" component={SceneTest} defaultProps={{ k: 2 }} durationInFrames={D2_SCENES[2].len} fps={30} width={1080} height={1920} />
+      <Composition id="D2S4" component={SceneTest} defaultProps={{ k: 3 }} durationInFrames={D2_SCENES[3].len} fps={30} width={1080} height={1920} />
+      <Composition id="D2S5" component={SceneTest} defaultProps={{ k: 4 }} durationInFrames={D2_SCENES[4].len} fps={30} width={1080} height={1920} />
+      <Composition id="D2S6" component={SceneTest} defaultProps={{ k: 5 }} durationInFrames={D2_SCENES[5].len} fps={30} width={1080} height={1920} />
+      <Composition id="SoGoodThumb1" component={SoGoodThumb1} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="SoGoodThumb2" component={SoGoodThumb2} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="SoGoodThumb3" component={SoGoodThumb3} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="DaysFilm" component={DaysFilm} durationInFrames={DAYS_FILM_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="DaysThumb" component={DaysThumb} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="TrustFrames" component={TrustFrames} durationInFrames={TRUST_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="ProveThumb" component={ProveThumb} durationInFrames={PROVE_THUMBS} fps={30} width={1080} height={1920} />
       <Composition id="ProveFilm" component={ProveFilm} durationInFrames={PROVE_FILM_FRAMES} fps={30} width={1080} height={1920} />
