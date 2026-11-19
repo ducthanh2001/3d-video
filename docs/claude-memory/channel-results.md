@@ -88,3 +88,10 @@ view; whether the feed is still pushing or has gone flat; whether looping (>100%
 - Work hard in silence (99F formula, 34 s) — 26K public; Studio at 22 h showed 28.9K, +84 subs, 142.6 h of watch time (avg about 17.8 s), 677 views/60 min.
 - Days v6 — 15K.
 - Be so good — 25K.
+
+Views reported/checked 2026-11-12 (channel @YourselfStories): Same hours 18k · 1% better/worse 5.1k · Hard work pushes. Smart work lifts. 2.7k ·
+You're closer than you think 2.6k · PROVE IT 1.5k · Let them laugh 1.2k · Do it until it's done 1.2k.
+Pattern holds: only the literal everyday two-lane hook (SAME HOURS) broke out; the rest sit at 1-3k. See [[own-channel-published]].
+
+2026-11-19: THE GAP (mindframe copy, 40 s): 3.1K at 13 h, 67.5% stayed, avg ~57% viewed, +2 subs = the weakest since the Nov 14 breakout.
+See [[competitor-new-1119]]. Next posted: "Pressure can crush you. Or lift you." (src/episodes/lift, 26 s, split into two 13 s parts for phone upload).

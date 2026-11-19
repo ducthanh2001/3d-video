@@ -30,3 +30,13 @@
 - [Twist per scene](twist-per-scene.md) — user: linear try/fail/succeed = ordinary; each scene needs an unexpected on-title camera reveal, different twist type each, one shake at the peak
 - [Competitor mindframe](competitor-mindframe.md) — @mindframeanim 18M/19M: ONE continuous contest scene, question title on top, trait lanes + counters + red-keyword thoughts, 'WHICH ONE ARE YOU?' ending
 - [No blackout time cards](no-blackout-time-cards.md) — user: black 'N DAYS LATER' cards stall the rhythm; use on-scene time-lapse (rolling DAY counter, day/night sweep, counters ticking)
+- [Competitor uploads 11/15-18](competitor-new-1119.md) — Simply Run Your Race/Obstacle, mindframe No Wheels (hero loses a wheel) vs our flop THE GAP
+- [Competitor top-1 'Work smart'](competitor-top1-work-smart.md) — 37.9M Short broken down scene by scene + script score + checklist (PHAN-TICH-SIMPLY-TOP1.md)
+- [Competitor visual library](competitor-visual-library.md) — 11 comparison templates K1-K11 + every studied vignette and why viewers get it (THU-VIEN-HINH-DOI-THU.md)
+- [Craft gap vs competitor](craft-gap-vs-competitor.md) — top light + gradients, simple true-shape objects, object-hero vs character vignettes alternating, close-on-object then wide reveal, real-world scale
+- [Format is fixed](feedback-story-first.md) — motivational stick-figure shorts only; "gripping" = stronger script inside that format, not a new genre
+- [Log performance reports](log-performance-reports.md) — standing rule: save every view/retention report to channel-results and diagnose before the next script
+- [Own channel published list](own-channel-published.md) — @YourselfStories: all 7 Shorts + views + ideas inside; re-list the channel before every pitch
+- [Own used ideas](own-used-ideas.md) — objects/themes already in the user's SCRIPT-*.md; check + grep before any pitch
+- [Script ideas log](script-ideas-log.md) — ideas already pitched to the user (2026-11-09 list of 7) so none is repeated
+- [Scripts cite the visual library](script-uses-visual-library.md) — every vignette names its template + competitor reference + what we change, then passes the 8-point logic test

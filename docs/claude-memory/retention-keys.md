@@ -98,3 +98,9 @@ Likely causes:
 - **Mid-film comprehension risks:** the bowling ghosts and the wide shots.
 
 **Lesson:** the prove-them / doubters theme, with a tight frame 0 of big figures mocking, beats a generic wisdom title.
+
+**"Talent vs Motivation vs Excuses vs Discipline: The Gap"** (mindframe format, 40 s), posted 2026-11-19 00:37, checked at ~13 h:
+- 3.1K views, only 138 in the last 60 min (flat). Stayed 67.5% (below the 70% line). 19.8 h watch time = avg ~23 s of 40 s (~57%, our others are 85–94%).
+- 80 likes, +2 subs, 3 comments ("WHICH ONE ARE YOU?" got no answers because few reach the end).
+- Causes: frame 0 shows 4 small lanes with tiny figures and no bright object (mindframe shows 4 big gold carts with counters at 0.0); everyone knows from the title that DISCIPLINE wins; the hero is never in danger (storm hits the others, his bridge holds); 40 s with jumps between days; the hidden YOU lane is only shown at the end.
+- Same week, the originators also dipped: mindframe's newest "No Wheels" 247K (vs 2.3M–20M), Simply "Obstacle becomes the bridge" 131K (dark, tiny-figure opening). See competitor-new-1119.
