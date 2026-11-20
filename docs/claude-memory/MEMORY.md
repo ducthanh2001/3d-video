@@ -40,3 +40,6 @@
 - [Own used ideas](own-used-ideas.md) — objects/themes already in the user's SCRIPT-*.md; check + grep before any pitch
 - [Script ideas log](script-ideas-log.md) — ideas already pitched to the user (2026-11-09 list of 7) so none is repeated
 - [Scripts cite the visual library](script-uses-visual-library.md) — every vignette names its template + competitor reference + what we change, then passes the 8-point logic test
+- [Long-form research](longform-research.md) — competitors have no long videos; ref channels 8-15 min; ideas pitched 2026-11-20 for our first long video
+- [Long-form packaging rule](feedback-longform-packaging.md) — user: every long video = title + thumbnail + first 30 s checked as one promise (6-point checklist)
+- [Long-form visual bar](feedback-longform-visuals.md) — many angles cut on words, dressed sets, chairs under sitters, running captions, doubt before help

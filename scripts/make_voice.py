@@ -4,6 +4,7 @@ Delete voice/voice.wav first to regenerate the speech. voice/sentences.json gets
 If voice/sentences_ref.json exists, every line is stretched (by the speaking speed, not by resampling) to the duration it had in that
 reference, so the picture, music and SFX timed to the earlier voice stay in sync without re-rendering the video."""
 import json
+import os
 import pathlib
 import sys
 
@@ -16,7 +17,7 @@ lines = [l.strip() for l in (root / "script.txt").read_text(encoding="utf-8").sp
 ref = json.loads((root / "sentences_ref.json").read_text(encoding="utf-8")) if (root / "sentences_ref.json").exists() else None
 
 SR = 24000
-GAP = 0.22
+GAP = float(os.environ.get("KOKORO_GAP", 0.22))  # pause between lines (long-form narration uses ~0.45)
 if not (root / "voice.wav").exists():
     from kokoro import KPipeline
 
@@ -27,7 +28,7 @@ if not (root / "voice.wav").exists():
 
     chunks, sent, t = [], [], 0.0
     for i, line in enumerate(lines):
-        speed = 1.4 if not ref else 1.2
+        speed = float(os.environ.get("KOKORO_SPEED", 1.4)) if not ref else 1.2
         a = say(line, speed)
         if ref:
             want = ref[i]["end"] - ref[i]["start"]

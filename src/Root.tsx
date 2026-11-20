@@ -80,6 +80,9 @@ import { GapFilm, GapPart, GAP_FRAMES, GAP_PARTS } from "./episodes/gap/Film";
 import { GapThumb } from "./episodes/gap/Thumb";
 import { LiftFilm, LIFT_FRAMES } from "./episodes/lift/Film";
 import { LiftThumb } from "./episodes/lift/Thumb";
+import { LatteTest } from "./episodes/cafe/LatteTest";
+import { CafeFilm, CAFE_FRAMES } from "./episodes/cafe/Film";
+import { CafeThumb } from "./episodes/cafe/Thumb";
 import { SCENES as SIL_SC } from "./episodes/silence/common";
 import { SceneTest } from "./episodes/days2/Test";
 import { SCENES as D2_SCENES } from "./episodes/days2/common";
@@ -152,6 +155,9 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="DoubtersThumb" component={DoubtersThumb} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="GapThumb" component={GapThumb} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="LiftThumb" component={LiftThumb} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="CafeFilm" component={CafeFilm} durationInFrames={CAFE_FRAMES} fps={30} width={1920} height={1080} />
+      <Composition id="CafeThumb" component={CafeThumb} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="LatteTest" component={LatteTest} durationInFrames={4} fps={30} width={1920} height={1080} />
       <Composition id="LiftFilm" component={LiftFilm} durationInFrames={LIFT_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="GapFilm" component={GapFilm} durationInFrames={GAP_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="GapPart1" component={GapPart} defaultProps={{ part: 0 }} durationInFrames={GAP_PARTS[0][1] - GAP_PARTS[0][0]} fps={30} width={1080} height={1920} />
