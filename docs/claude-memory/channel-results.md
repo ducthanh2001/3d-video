@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 4003487e-6bb2-4bd6-a79d-aff6156d16a5
-  modified: 2026-11-08T16:11:03.974Z
+  modified: 2026-11-27T17:30:01.467Z
 ---
 
 "SAME HOURS" (src/episodes/samehours, 34.2 s, 5 vignettes, bold pictogram style, own phonk score) reached ~16k views and ~70% retention
@@ -95,3 +95,136 @@ Pattern holds: only the literal everyday two-lane hook (SAME HOURS) broke out; t
 
 2026-11-19: THE GAP (mindframe copy, 40 s): 3.1K at 13 h, 67.5% stayed, avg ~57% viewed, +2 subs = the weakest since the Nov 14 breakout.
 See [[competitor-new-1119]]. Next posted: "Pressure can crush you. Or lift you." (src/episodes/lift, 26 s, split into two 13 s parts for phone upload).
+
+2026-11-19 23:00: "Pressure can crush you. Or lift you." = 26.7K views at 8 h, 77.2% stayed, 0:24/0:26 avg, +47 subs. Best launch so far. See [[lift-formula]].
+2026-11-20 23:00: "Pain + Purpose = Power" = 176.1K views at 23 h (~6.4K/h), +267 subs, 77.7% stayed, ~73% avg viewed. Channel record. See [[lift-formula]].
+2026-11-21 13:20: "Weight + Will = Strength" (posted 01:26, 0:28 with the user's music edit, user thumbnail "NEVER GIVE UP") = 40.6K views at ~12 h
+(19.0K engaged), 9,025 views in the last 60 min and still accelerating, 73.6% stayed, avg view duration 0:31 on 0:28 (>100% = the loop
+ending, 5 new pushers, gets rewatched), +42 subs. Slower start than Power (stayed 73.6 vs 77.7) but a stronger loop and a still-rising curve.
+The user felt it was less tense than the glass punch, so the race remake "WHO REACHES THE TOP?" (src/episodes/race) was built next.
+2026-11-22 16:00: "You Can Do It" (youcan v5 + fixes, 3 scenes: I'M POSSIBLE cliff / echo + chasm jump / wall punch, 39 s, posted 2026-11-21 22:18) =
+2,484 public views at ~18 h, 41 likes = a flop, same curve as THE GAP (3.1K at 13 h). Studio not readable: Chrome is logged into a different Google
+account (Thành Lê đức + Milolox Stories), not the @YourselfStories one; stayed % unknown. Same day public: Pain + Purpose = Power 188K, Weight + Will =
+Strength 66K, Pressure/Lift 43K, Work in silence 97K, The Gap 21K. Diagnosis: single-scene equation films (one hero, big body in trouble at frame 0,
+title equation on screen, 26-28 s) win 3/3; multi-scene "vignette" films with 3 new worlds to decode (YCDI, Gap at 40 s) die. User's own read
+(2026-11-22): single-frame + race scripts attract more. Advice: post the ready Race episode (src/episodes/race, single scene) next.
+2026-11-22 16:09 Studio (user screenshots): You Can Do It = 2.5K views, 1.2K engaged, **59.4% stayed** / 40.6% swiped, avg 0:27 of 0:39 (~69%),
+10.7 h watch, +3 subs, 8 views in the last 60 min (dead since ~6 h after posting, below the typical-performance band). Confirms the 62% rule: the
+first second (small figure on a cliff, generic title) lost 4 in 10 viewers; those who stayed watched most of it. Retention curve not ready yet.
+2026-11-23 13:16: "Hard work beats talent when talent doesn't work hard" (karate final, src/episodes/karate, 0:28, posted 2026-11-22 23:43) =
+2,034 public views / 44 likes at 13.5 h. Studio (read from the user's Chrome, now on the right account; stopped because the user started typing):
+1,780 views in the first 6 h 11 min (typical band 1.6K-2.6K, low end), 9.2 h watch time (= ~16 s per view = only ~58% of 28 s viewed,
+vs >100% on Weight), +4 subs, 46 views in the last 60 min (42 Shorts feed) = dead like YCDI. Stayed % not seen (dropdown covered it).
+Diagnosis: second multi-world flop in a row. Viewers now leave MID-video (new for us): the 6.7-15 s split-screen flashback (two small panels,
+4 new sets: bedroom, rain track, gym montage, sofa) stops the fight and makes them decode new worlds, exactly what killed YCDI/Gap.
+Frame 0 was busy (crowd, scoreboard, referee, figures ~1/3 tall) and had no title equation on screen; the title is a cliché quote.
+Winners (Power 188K, Weight 66K, Lift 43K) = one continuous scene, equation title on screen, one huge hero in danger at frame 0, no flashback.
+2026-11-23 22:41: "He came last. The crowd went crazy." (lastplace, 0:28, posted about 18:49) = 2,765 public views and 100 likes at about 3.9 h.
+- That is about 700 views per hour and a 3.6% like ratio, the best like ratio of the recent flops.
+- Faster than karate (1,780 in 6 h) but far from Lift (26.7K at 8 h).
+- The user said it is "khá okie" (pretty OK).
+- Studio failed: Chrome was on the wrong account again.
+
+Same day: Hard work beats talent 3.8K, You Can Do It 3.9K.
+2026-11-24 14:17: "The harder they push you down, the higher you go." (pushdown, 0:29, posted 2026-11-24 02:24).
+Read in Studio. Chrome is now the right account; open URLs with Start-Process chrome.exe <url> and scroll with mouse_event wheel.
+
+| Metric | Value |
+|---|---|
+| Views at about 12 h | 11.4K, typical band, still climbing |
+| Views in the last 60 min | 1,693 (1.5K from the Shorts feed) |
+| Stayed to watch | 70.0% |
+| Likes | 166 |
+| Watch time | 55.5 h |
+| Average view | about 17.5 s of 29 s, about 60% |
+| Subscribers | +14 |
+
+- Best launch since Weight; the user says views and engagement are better.
+- Goal set by the user: 80% stayed and over 100% average viewed, to reach 1M.
+- Diagnosis:
+  - The 2-line title at frame 0 is heavy to read.
+  - The payoff ends at about 22 s, but the film runs 7 more low-tension seconds (trophy, pit HOW?, caption, loop whip), so people swipe before the loop and rewatches are lost.
+  - Weight hit >100% because its ending looped straight back.
+
+2026-11-25 23:00 (Studio plus the public list): "Same debt. Two couples." (osVaSN2JMCo, 0:21, posted 2026-11-24 17:46) = 2.2K at about 29 h.
+- Far below the typical band (grey band about 36K).
+- 65.5% stayed; 7.3 h watch time, about 12 s of 21 s viewed (about 57%).
+- 26 likes, +1 sub.
+- One spike in the first hour, then dead. Flop.
+
+Current public counts:
+| Short | Views |
+|---|---|
+| Power | 190K |
+| Work in silence | 98K |
+| Push down (spring) | 83K, up from 11.4K at 12 h |
+| Weight | 67K |
+| Lift | 44K |
+| Last place | 29K, up from 2.7K at 4 h |
+| Karate | 29K, up from 2K at 13 h; slow growers, not flops |
+| You Can Do It | 5.2K |
+| Same debt | 2.1K |
+
+LESSON (data-proven):
+- The channel's seed audience responds only to the "ONE orange-neon YOU crushed by labelled pressure → counter → breakthrough up into gold" formula (Power, Push down, Weight, Lift).
+- Changing to DEMIC style, couples/money, two lanes or no YOU = the seed audience swipes, and the video dies in the first test.
+- Don't judge a video before 48–72 h: some grow late.
+
+2026-11-26 22:43 (Studio, Fergus profile = Chrome "Profile 7"): "They called it luck." (nRRLZfLtlYI, 0:25, user's own cover "EVERY ARROW A STEP", posted ~2026-11-26 00:59) = 5.3K at ~22 h.
+- Studio marks it below typical: the grey typical band is ~30K at the same age.
+- Watch time 22.6 h → ~15.4 s average viewed of 25 s (~61%, under the ≥70% push line).
+- Last 60 min: 481 views (460 from the Shorts feed), still trickling. +8 subs.
+- Likely causes (from the v4 stills; retention curve not read yet):
+  - frame 0 = a small figure jumping plus a thin arrow from the edge, with no visible mocking enemy (archers first seen at 56–76);
+  - counter shows 0/30;
+  - frames ~60–100 are mostly empty dark wall.
+  - Push down/Power showed the big threat and mockers AT frame 0.
+
+2026-11-28 00:23 (Studio): "Effort + Patience = Breakthrough" (7Qki70lBOJw, 0:28, the user's own build, equation title like Power, posted 2026-11-27 18:23) = 39 views / 19 engaged at about 6 h.
+- Average view 0:28 (about 100%), 72% stayed, 1 like, 1 share, 0 subs.
+- Studio's typical band at the same age is about 1.6K.
+- Last 60 min: 5 views.
+- Diagnosis: the problem is NOT retention. YouTube served it to only about 30–50 people: a tiny first test pool. The 72%/100% figures rest on 19 engaged views, so they are not yet reliable.
+- Suspects:
+  - the channel's recent run of weak uploads (luck 5.3K and the 2.1K flop), which shrinks the seed pool;
+  - similarity to the earlier "Pain + Purpose = Power" (the same equation format), which can trigger reused-content throttling;
+  - posting time.
+- Re-check at 48–72 h.
+- Same check (public list, UTC posting times):
+  | Short | Posted (UTC) | Views |
+  |---|---|---|
+  | They cut his ropes. | 11-26 17:51 | 11.7K at about 30 h |
+  | They called it luck. | 11-25 17:59 | 9.4K |
+  | Same debt. | 11-24 10:46 | 2.7K |
+  | Push down | 11-23 19:24 | 91K |
+  | Last place | 11-23 11:48 | 29.6K |
+  | Effort + Patience | 11-27 11:23 | 32 |
+- "Effort + Patience" went up only about 17 h after Cut ropes, while Cut ropes was still being pushed, and at 06:23 US Eastern.
+- Rule: post at least 24 h apart, at about 17–20 UTC (00–03 VN, US midday), and don't post while the previous Short is still climbing.
+
+2026-11-28: "Same debt. Two couples." (osVaSN2JMCo) = 2,655 public views / 28 likes on YouTube at ~4 days (dead since hour 1),
+but the user's Facebook post of it passed **2M views**. Same film, opposite result → platform/audience fit, not content quality.
+See the correction in [[feedback-stick-to-formula]]. Studio not read this time (no browser tool in that session).
+
+2026-11-29 18:20 VN (Studio, Chrome Profile 7 "Fergus"; opened with Start-Process + PowerShell screenshot/scroll scripts, no browser tool):
+| Short (posted VN time) | Views | Stayed | Avg viewed | Likes / subs |
+|---|---|---|---|---|
+| They cut his ropes. (11-27) | 21.6K | **77.6%** | ~13.5 s / 0:24 | 227 / +16 |
+| The door was never locked. (11-28 01:45) | 6.1K | 61.8% | ~13.4 s / 0:27 (~50%) | 35 / 0 |
+| Same salary. Two couples. (11-28 15:34, FB film also put on YT) | 3.9K | 65.2% | ~13.9 s / 0:23 (~60%) | 30 / +4 |
+| What hits you now will carry you later. (11-29 11:51) | 1.4K at 6.5 h | 63.6% | ~15.4 s / 0:30 (~51%) | 22 / +1 |
+| 121 days. Only one broke through. (= Effort + Patience, 11-27) | 96 | 63.1% | — | 1 / 0 |
+Diagnosis: every flop sits at 61-65% stayed (under the 70% push line); only Cut ropes (77.6%) got pushed. Plus 5 Shorts in ~3 days
+(2 per day), and 2 of them posted at US night (15:34 and 11:51 VN = 08:34 / 04:51 UTC). Same salary is a FB-genre film on the YT channel.
+
+2026-11-30 22:12 VN (Studio, Fergus profile): "Who falls first? Talent vs Discipline" (yBN67E7eCvg, 0:37 as posted, built as src/episodes/whofalls v5,
+posted 2026-11-29 ~23:05 VN) = 28.9K views at ~23 h, inside Studio's typical band (green tick), **74.5% stayed**, 163.8 h watch time
+(~20.4 s average = ~55% of 37 s), 496 likes (1.7%), +40 subs, 236 views in the last 60 min (201 Shorts feed, 18 search) = slowing.
+Best since Push down; public list same day: What hits you 1.8K, Same salary 5.7K, The door 7.7K, Cut ropes 21K.
+Read: the "X vs Y vs Z: WHO ...?" contest format (mindframe's engine) works on our channel too; "vs" in the title also brings search views.
+Weak spot: viewers leave around the middle (55% viewed): 36 s is long; tighten to ~28-30 s next time.
+
+2026-12-03 (public counts only, Studio not reachable): "Those who can't see the risk jump. And win." (cvUQX9ryhXw, 25 s, posted
+2026-12-02) 27.8K / 365 likes at ~1 day; "You're not behind. You're on your own clock." (e25L83VefXE, 45 s, garage) 6.1K / 125 likes
+at ~2 days; "Who survives to the top?" 16K; "Who falls first?" 29K. Diagnosis in [[competitor-new-1203]]: the 45 s wide-room story
+under-performs; the short top-caption flip with action at frame 0 is the current winner. Stayed % still needed from Studio.

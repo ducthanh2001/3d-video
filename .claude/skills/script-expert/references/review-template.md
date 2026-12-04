@@ -9,7 +9,7 @@
 | Anti-AI (stop-slop dimensions: Directness, Rhythm, Trust, Authenticity, Density, each /10) | /50 | ≥ 40 | |
 | review-kich-ban groups A, C, D (0/1/2 each) | | no 0, at most two 1s | |
 | Cold-viewer test (sound off, one sentence) | pass / fail | pass | |
-| Word budget (card ≤ 6, bubble ≤ 5, hook ≤ 9, title ≤ 60 chars, ~25 words total) | pass / fail | pass | |
+| Word budget (card ≤ 6, bubble ≤ 6 (mocker ≤ 9), hook ≤ 9, title ≤ 60 chars, ~25 words total) | pass / fail | pass | |
 | Channel rules (frame 0 literal, real physics, no faces, B&W + gold/red, no competitor idea) | pass / fail | pass | |
 
 ## 2. Worst problems (max 10, biggest first)

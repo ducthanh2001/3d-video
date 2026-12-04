@@ -37,3 +37,39 @@ https://www.youtube.com/@mindframeanim/shorts was studied on 2026-11-18. Frames 
 - Keep our doubters / mocking angle as one of the lanes or obstacles.
 
 Related: [[competitor-2m-structure]], [[winning-formula-1m]], [[retention-keys]].
+
+**Deep re-study 2026-11-23 (2 fps; frames in out/_ref/n1123).** Views now: bar 24M, mine 23M, "They Tried to Stop Him" 3.8M (45 s).
+
+"They Tried to Stop Him" timeline:
+- One continuous left-to-right run on a dark brown horizon, with the question "HOW FAR WILL YOU GO?" on top the whole time.
+- The small white hero is labelled YOU. Every 5–8 s a new enemy appears, each a giant RED word:
+  1. LAZINESS: a grey figure trips him at about 3 s. He falls, pulls free, says "NOT TODAY!", with a red manga impact flash.
+  2. PRESSURE: a boulder falls on him ("IT'S SO HARD."). He holds it, then throws it.
+  3. CRITICISM: a crowd shouts "YOU CAN'T DO IT / LOL / JUST QUIT / IT'S OVER" and throws spears that stick in a wall. He climbs the spears; the crowd says "HE CHEATED / LUCKY / I COULD DO THAT TOO".
+  4. DOUBT: a rain of arrows plus questions ("ARE YOU GOOD ENOUGH? / WHAT IF YOU FAIL?"). He answers in orange: "I DO.", and the word shatters.
+  5. LIFE: a giant stake smashes his legs. He crawls to a gold SUCCESS gate: "LIFE CAN BREAK MY LEGS. NOT MY WILL."
+
+Formula:
+- A question title.
+- One hero on one continuous path.
+- Personified enemies the viewer recognises in their own life.
+- Each enemy speaks with one red keyword; the hero replies in orange.
+- Escalation up to the worst one.
+- A gold goal visible far ahead.
+- A quotable final line.
+
+This is exactly the source of our Lift/Power winners. Karate, Started and EasyHard drifted away from it.
+
+**Re-study 2026-11-29 (1 fps sheets in video-ai/out/_ref/mf1129, study only).** Views now: bar 28M, mine 24M, Stop Him 5.1M, 365 running 2.8M,
+**Fear vs Focus vs Anger 1.8M** (was 121K on 11-19: a slow grower), No Wheels 1.1M, **"Motivation vs Discipline vs Obsession — who breaks through?" 788K (newest)**,
+Talent vs Hard Work 705K. Non-race solo ones stay low: Everything Has Its Time 126K, Everyone Sees The Win 74K. => the "X vs Y vs Z — WHO ...?" race is their engine.
+- WHO BREAKS THROUGH? (34.5 s): 3 stacked lanes OBSESSION / DISCIPLINE / MOTIVATION, each hits the SAME gold-outlined wall. Motivation "THIS WILL BE EASY" →
+  "WHY ISN'T IT BREAKING?" → "??" → walks off at ~8 s ("IT'S NOT WORTH IT"), pickaxe left on the floor. Obsession "FASTER." breaks wall 1 at 8 s → wall 2 "NEXT." →
+  pick breaks at ~14 s "I DON'T NEED IT", turns RED, punches with bare fists "THEY ONLY GET HARDER." "ONE MORE.". Discipline "ONE HIT AT A TIME." "STEADY." → hammer
+  head breaks → "FIX IT. KEEP GOING." (sits and repairs) "I'M NOT DONE." "AGAIN.". ~29 s obsession breaks the last wall into a gold skyline sunrise, camera rises,
+  title gains "WHICH ONE ARE YOU?" (YOU red). Discipline still hammering.
+- WHO GETS OUT? (26 s): 3 VERTICAL pits side by side FEAR (purple) / FOCUS (white) / ANGER (red); grey mockers on the rim throw word-rocks (JUST QUIT, YOU CAN'T,
+  LOOK AT HIM). Fear covers, "CAN YOU STOP, PLEASE?", buried. Focus "I'LL DO IT" "I CAN HANDLE IT" "I WON'T FAIL" stands on each rock (= our Lift mechanic).
+  Anger "MORE! MORE!" "I'LL WIN" climbs fast in red, then is left red-outlined while Focus rises glowing gold between the mockers. "WHICH ONE ARE YOU?".
+Rules taken: same task + same obstacle in every lane; reactions to the SAME setback show the trait; the quitter leaves at ~25%; a tool breaks at ~40%; a
+2nd/3rd harder wall; the payoff is a NEW lit world revealed behind the obstacle; 26-35 s; one red keyword per line; question title with one gold/red word.

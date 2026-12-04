@@ -104,3 +104,26 @@ Likely causes:
 - 80 likes, +2 subs, 3 comments ("WHICH ONE ARE YOU?" got no answers because few reach the end).
 - Causes: frame 0 shows 4 small lanes with tiny figures and no bright object (mindframe shows 4 big gold carts with counters at 0.0); everyone knows from the title that DISCIPLINE wins; the hero is never in danger (storm hits the others, his bridge holds); 40 s with jumps between days; the hidden YOU lane is only shown at the end.
 - Same week, the originators also dipped: mindframe's newest "No Wheels" 247K (vs 2.3M–20M), Simply "Obstacle becomes the bridge" 131K (dark, tiny-figure opening). See competitor-new-1119.
+
+**"Pressure can crush you. Or lift you."** (src/episodes/lift, 26 s, one continuous scene), posted 2026-11-19 15:09, checked at about 8 h (23:00):
+- **26.7K views, the best start the channel has had.** Engaged views 13.2K. Still about 1.2K views per hour. Studio's typical band for the channel is 1.2–2K.
+- **Stayed 77.2%** (swiped away 22.8%). Average view 0:24 of 0:26, about 92%. +47 subs. Watch time 105 h.
+- The retention curve was not processed yet.
+- Compare:
+  - THE GAP: 3.1K at 13 h, 67.5% stayed.
+  - Every expert: 6.1K at 22 h, 79.5% stayed.
+  - Doubters: 20.5K at 21 h, 83.3% stayed.
+
+See [[lift-formula]].
+
+**"Pain + Purpose = Power ⚡"** (src/episodes/power, glass ceiling, neon on charcoal, 27 s), posted 2026-11-20 00:18, checked at about 23 h (23:02):
+- **176.1K views**, the channel record. Still about 6.4K views per hour. +267 subs.
+- 1.0K watch hours, so the average view is about 20 s of 28 s (about 73%).
+- Swiped away 22.3%, so **stayed about 77.7%**.
+- Traffic: Shorts feed 5.6K, other features 500 (per hour).
+- I stopped reading Studio there because the user was typing in the Claude app; rule: don't steal focus.
+
+2026-11-26, "They called it luck." (25 s, 5.3K at ~22 h): stayed to watch 78% (good hook), but average viewed only ~80%.
+- Payoff (trophy lift) is at 17.5 s, followed by a ~7 s tail: reveal pull-back, LUCKY bubble, caption, loop. Viewers leave after the payoff, so there is no rewatch.
+- Rule: average viewed must be ≥100% (the user's target) → end ≤2 s after the payoff and put the caption/reveal ON the payoff, not after it. The loop seam must restart the hook immediately.
+- Fixing the hook alone is not enough.
