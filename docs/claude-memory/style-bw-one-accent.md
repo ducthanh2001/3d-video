@@ -17,3 +17,8 @@ tinted in colour (blue walls, brown wood, blue blankets — the "muted" palette 
 B&W vs muted look test said: "tôi vẫn giữ đen trắng và chủ đạo và + thêm màu phù hợp khác" (2026-11-08).
 **How to apply:** start from the "bw" palette of src/episodes/look/BedroomTest.tsx; add a colour only where it means something;
 see [[competitor-visual-grammar]] and [[channel-results]].
+
+**2026-11-19 (PAIN + PURPOSE = POWER, neon style):**
+- The user found a red/maroon full-sky background and a bright orange sunrise "glaring" (chói). Even in the neon-glow style, keep the background dark grey or charcoal like the earlier videos, and let only the glowing figures and cracks carry colour.
+- Keep sunrises soft and dim.
+- Spirits and characters need a label over the head and speech bubbles, otherwise the story is unclear.

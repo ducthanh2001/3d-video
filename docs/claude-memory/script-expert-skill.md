@@ -19,3 +19,9 @@ Upstream repos were NOT installed as-is; clones only in the session scratchpad.
 
 Also in the project (2026-11-12): video-ai/.claude/skills/review-kich-ban (user-level skill copied in) and
 video-ai/.claude/skills/rea-video (video breakdown, Apache-2.0; see its LOCAL-SETUP.md; used for [[competitor-film-craft]]).
+
+2026-12-01, the user asked that every script follow a fixed skeleton: added references/story-skeleton.md (MANDATORY; from
+muse-video-skill, MIT: twist ratio 40/20/30/10, 1-10 emotion curve per scene, character sheet with a FLAW that drives the
+action, 3-different-cause failure ladder, threat -> tool, beat-table columns, APPROVE/REVISE/REJECT gate with ≤ 2 rounds).
+Skeletons: A mocked hero -> reversal ([[competitor-new-1201]]), B labelled contest, C vignette ladder. Bubble limit is now ≤ 6
+words (mocker's opening line ≤ 9). Workflow is 10 steps.

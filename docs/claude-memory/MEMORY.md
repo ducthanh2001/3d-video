@@ -11,7 +11,7 @@
 - [shorts-craft skill](shorts-craft-skill.md) — video-ai/.claude/skills/shorts-craft: camera/motion/anti-AI writing rules (from cinecode, MIT) + src/kit/motion.ts; read before scripting or animating
 - [Competitor hooks](competitor-hooks.md) — 176-short ranking + frame-0 study: top hooks are minimal black, 2 big labelled figures, a surprising contrast, progress moving by 2 s
 - [No detailed faces](no-detailed-faces.md) — no eyes/mouths on figures; emotion = heavy body action + sweat
-- [script-expert skill](script-expert-skill.md) — video-ai/.claude/skills/script-expert: write+review scripts (SUCCESs, STEPPS, anti-AI tells; stop-slop/humanizer/wondelai MIT)
+- [script-expert skill](script-expert-skill.md) — video-ai/.claude/skills/script-expert: write+review scripts; MANDATORY story-skeleton.md (A mocked-hero reversal / B contest / C ladder, intensity curve, flaw sheet, gate)
 - [Episode: Pressure makes diamonds](episode-pressure-diamonds.md) — approved 2-lane film (penalty/coal/exam/anvil/interview), files, next: thumbnail + parts
 - [Object scene rules](object-scene-rules.md) — object-only scenes must show the title's transformation, readable in B&W, clever; rejected list
 - [Scene drawing lessons](scene-drawing-lessons.md) — football pitch like EQhrPwTjhBI, exam room side view, stress vs focus, self-review + keep only latest stills
@@ -43,3 +43,23 @@
 - [Long-form research](longform-research.md) — competitors have no long videos; ref channels 8-15 min; ideas pitched 2026-11-20 for our first long video
 - [Long-form packaging rule](feedback-longform-packaging.md) — user: every long video = title + thumbnail + first 30 s checked as one promise (6-point checklist)
 - [Long-form visual bar](feedback-longform-visuals.md) — many angles cut on words, dressed sets, chairs under sitters, running captions, doubt before help
+- [Lift formula](lift-formula.md) — 'Pressure can crush you. Or lift you.' 26.7K/8h, 77% stayed: one hero, big threat + mocking at frame 0, escalating danger, enemies' weapon becomes his tool on the drop, loop
+- [Approve script before build](approve-script-before-build.md) — user: never start building/rendering until they explicitly approve the full script
+- [Competitor Simply top-9](competitor-simply-top9.md) — 9 million-view shorts: big body in trouble at frame 0, universal feeling, zoom-out reframe; avoid-list
+- [Action at frame 0](action-at-frame-zero.md) — open mid-impact + close; single-scene action films main line, hybrid vignettes+climax interleaved
+- [Cay = injustice](feedback-cay-injustice.md) — user: persona races feel flat; one wronged YOU, dirty tricks every 2-3 s, payback on the drop
+- [Channel visual style](feedback-channel-visual-style.md) — user: semi-3D realistic look (ice, cliff) doesn't fit; keep the neon stick figures on a dark stage like Weight/Power
+- [Competitor 'Be kind' umbrella](competitor-kind-umbrella.md) — 80M Short: one hero + umbrella tool, 12 silent 3 s good deeds, VIP-door payoff; AI-video painterly look
+- [Simple hook first](feedback-simple-hook-first.md) — user: too many details kills frame 0; max 3 things at f0, one repeated action growing, 3-4 beats
+- [Long video: Universe conspires](long-video-universe-conspires.md) — the channel's only long video (9:24, 2026-11-20, qrj3OkWFeTg), café/five o'clock story; source not on disk
+- [Local ComfyUI pipeline](local-comfyui-pipeline.md) — C:\Users\pc\ComfyUI: Z-Image Turbo stills (60 s) + Wan 2.2 14B 6 s clip (~13 min) on RTX 4060; SDXL route rejected
+- [Power look only](feedback-power-look-only.md) — user: visuals got uglier since karate; reuse power/neon.tsx + serif equation title + one hazy set, no chunky outlined rigs
+- [Competitor DEMIC](competitor-demic.md) — FB 37M followers: money + couples two-lane comparisons win (spends first vs builds first 12M, love both sides 4.2M)
+- [Stick to the formula](feedback-stick-to-formula.md) — 2026-11-25 data: only one-orange-YOU vs labelled pressure → counter → gold breakthrough wins (Power 190K, Push down 83K); DEMIC couples style flopped on YT 2.7K but hit 2M+ on FB (platform fit, not content)
+- [Build speed](feedback-build-speed.md) — user finds builds slow: split motion into YOU + THEM agents, 1-2 contact sheets each, ~20 min budget, state ETA
+- [Competitor 11/26 twists](competitor-new-1126.md) — 7 newest Simply/mindframe: twist at 40-70% of every scene, new lit set per payoff, 1-2.5 s tail, decoy leader; why luck stalled
+- [White figures, back to 2D](feedback-3d-white-figures.md) — 3D tried once (SANDBAGS) then user said 2D again: white figure, captions ≥2 s, few cuts, cause+effect in one frame
+- [Pacing + focus](feedback-pacing-focus.md) — user: multi-character films too fast; 4-5 s beat per character with a close-up, wide master, names under feet, setting-true props
+- [Competitor newest 12/01](competitor-new-1201.md) — Simply: one-hero life story + mocker line + ironic reversal (doctor 3.2M); 2.5D lit rooms beat true 3D (163K)
+- [Competitor + ours 12/03](competitor-new-1203.md) — Simply doctor 14M, mindframe 365-day lifting 746K; our garage 6.1K vs own 25 s risk-jump 27.8K/day: short + f0 action wins for us
+- [Competitor Varkyn](competitor-varkyn.md) — 18K-sub channel, 4 stacked neon trait lanes, 'Who Escapes Prison?' 6.8M/1 day; scenarios they used
