@@ -90,8 +90,6 @@ import { YouCanFilm, YouCanPart, YOUCAN_FRAMES, YOUCAN_PARTS } from "./episodes/
 import { YouCanThumb } from "./episodes/youcan/Thumb";
 import { TowerFilm, TowerPart, TOWER_FRAMES, TOWER_PARTS } from "./episodes/tower/Film";
 import { TowerThumb } from "./episodes/tower/Thumb";
-import { IceFilm, IcePart, ICE_FRAMES, ICE_PARTS } from "./episodes/ice/Film";
-import { IceThumb } from "./episodes/ice/Thumb";
 import { CheatFilm, CheatPart, CHEAT_FRAMES, CHEAT_PARTS } from "./episodes/cheat/Film";
 import { CheatThumb } from "./episodes/cheat/Thumb";
 import { KarateFilm, KaratePart, KARATE_FRAMES, KARATE_PARTS } from "./episodes/karate/Film";
@@ -276,10 +274,6 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="TowerPart1" component={TowerPart} defaultProps={{ part: 0 }} durationInFrames={TOWER_PARTS[0][1] - TOWER_PARTS[0][0]} fps={30} width={1080} height={1920} />
       <Composition id="TowerPart2" component={TowerPart} defaultProps={{ part: 1 }} durationInFrames={TOWER_PARTS[1][1] - TOWER_PARTS[1][0]} fps={30} width={1080} height={1920} />
       <Composition id="TowerThumb" component={TowerThumb} durationInFrames={1} fps={30} width={1080} height={1920} />
-      <Composition id="IceFilm" component={IceFilm} durationInFrames={ICE_FRAMES} fps={30} width={1080} height={1920} />
-      <Composition id="IcePart1" component={IcePart} defaultProps={{ part: 0 }} durationInFrames={ICE_PARTS[0][1] - ICE_PARTS[0][0]} fps={30} width={1080} height={1920} />
-      <Composition id="IcePart2" component={IcePart} defaultProps={{ part: 1 }} durationInFrames={ICE_PARTS[1][1] - ICE_PARTS[1][0]} fps={30} width={1080} height={1920} />
-      <Composition id="IceThumb" component={IceThumb} durationInFrames={1} fps={30} width={1080} height={1920} />
       <Composition id="CheatFilm" component={CheatFilm} durationInFrames={CHEAT_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="CheatPart1" component={CheatPart} defaultProps={{ part: 0 }} durationInFrames={CHEAT_PARTS[0][1] - CHEAT_PARTS[0][0]} fps={30} width={1080} height={1920} />
       <Composition id="CheatPart2" component={CheatPart} defaultProps={{ part: 1 }} durationInFrames={CHEAT_PARTS[1][1] - CHEAT_PARTS[1][0]} fps={30} width={1080} height={1920} />
