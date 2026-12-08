@@ -100,6 +100,22 @@ import { StartedFilm, StartedPart, STARTED_FRAMES, STARTED_PARTS } from "./episo
 import { StartedThumb } from "./episodes/started/Thumb";
 import { LiftFilm, LIFT_FRAMES } from "./episodes/lift/Film";
 import { LiftThumb } from "./episodes/lift/Thumb";
+import { IceFilm, ICE_FRAMES } from "./episodes/ice/Film";
+import { IceThumb } from "./episodes/ice/Thumb";
+import { LeapFilm, LEAP_FRAMES } from "./episodes/leap/Film";
+import { LeapThumb } from "./episodes/leap/Thumb";
+import { HitsEngineTest } from "./episodes/hits/EngineTest";
+import { CarryFilm, CARRY_FRAMES } from "./episodes/carry/Film";
+import { CarryThumb } from "./episodes/carry/Thumb";
+import { HitsFilm, HITS_FRAMES } from "./episodes/hits/Film";
+import { HitsThumb } from "./episodes/hits/Thumb";
+import { HitsSeaTest } from "./episodes/hits/sets/SeaTest";
+import { HitsVillageTest } from "./episodes/hits/sets/VillageTest";
+import { HitsCliffTest } from "./episodes/hits/sets/CliffTest";
+import { EdgeSetTest } from "./episodes/edge/SetTest";
+import { EdgeFigTest } from "./episodes/edge/FigTest";
+import { EdgeFilm, EDGE_FRAMES } from "./episodes/edge/Film";
+import { EdgeThumb } from "./episodes/edge/Thumb";
 import { LatteTest } from "./episodes/cafe/LatteTest";
 import { CafeFilm, CAFE_FRAMES } from "./episodes/cafe/Film";
 import { CafeThumb } from "./episodes/cafe/Thumb";
@@ -381,6 +397,22 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="CafeThumb" component={CafeThumb} durationInFrames={1} fps={30} width={1280} height={720} />
       <Composition id="LatteTest" component={LatteTest} durationInFrames={4} fps={30} width={1920} height={1080} />
       <Composition id="LiftFilm" component={LiftFilm} durationInFrames={LIFT_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="IceThumb" component={IceThumb} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="IceFilm" component={IceFilm} durationInFrames={ICE_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="HitsSeaTest" component={HitsSeaTest} durationInFrames={900} fps={30} width={1080} height={1920} />
+      <Composition id="HitsVillageTest" component={HitsVillageTest} durationInFrames={900} fps={30} width={1080} height={1920} />
+      <Composition id="HitsCliffTest" component={HitsCliffTest} durationInFrames={900} fps={30} width={1080} height={1920} />
+      <Composition id="EdgeSetTest" component={EdgeSetTest} durationInFrames={900} fps={30} width={1080} height={1920} />
+      <Composition id="EdgeFigTest" component={EdgeFigTest} durationInFrames={900} fps={30} width={1080} height={1920} />
+      <Composition id="EdgeThumb" component={EdgeThumb} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="EdgeFilm" component={EdgeFilm} durationInFrames={EDGE_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="HitsThumb" component={HitsThumb} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="HitsFilm" component={HitsFilm} durationInFrames={HITS_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="CarryThumb" component={CarryThumb} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="CarryFilm" component={CarryFilm} durationInFrames={CARRY_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="HitsEngineTest" component={HitsEngineTest} durationInFrames={60} fps={30} width={1080} height={1920} />
+      <Composition id="LeapThumb" component={LeapThumb} durationInFrames={1} fps={30} width={1080} height={1920} />
+      <Composition id="LeapFilm" component={LeapFilm} durationInFrames={LEAP_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="GapFilm" component={GapFilm} durationInFrames={GAP_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="GapPart1" component={GapPart} defaultProps={{ part: 0 }} durationInFrames={GAP_PARTS[0][1] - GAP_PARTS[0][0]} fps={30} width={1080} height={1920} />
       <Composition id="GapPart2" component={GapPart} defaultProps={{ part: 1 }} durationInFrames={GAP_PARTS[1][1] - GAP_PARTS[1][0]} fps={30} width={1080} height={1920} />

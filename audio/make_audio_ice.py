@@ -1,70 +1,103 @@
-"""SFX for "WHO MAKES IT OFF THE ICE?" (src/episodes/ice, 900 frames = 30 s). FUNK UNIVERSO from song 0:00: drop 20.0 s = frame 600 = the lake shatters.
-usage: .venv/Scripts/python.exe audio/make_audio_ice.py -> audio/ice/sfx_only.wav"""
+"""SFX for "Effort + Patience = Breakthrough" (src/episodes/ice, 810 frames = 27 s).
+usage: .venv/Scripts/python.exe audio/make_audio_ice.py -> audio/ice/sfx_only.wav
+Cue frames come from audio/ice/sfx-cues.json, exported from src/episodes/ice/events.ts (the one time source).
+FUNK UNIVERSO is laid by the user in YouTube from 0:00 of the song: its 808 drop (20.28 s) = frame 608 = the wall bursting."""
+import json
 import pathlib
 
 import numpy as np
 import soundfile as sf
 
 HERE = pathlib.Path(__file__).resolve().parent
-db_src = (HERE / "make_audio_doubters.py").read_text(encoding="utf-8")
-exec(db_src[: db_src.index("\nsfx = np.zeros")])  # synths: laugh, pop, strum, engine, splash, applause, roar, boom, crack, thud, clunk, chunk, whoosh, hiss, swell, chime, note...
+d2 = (HERE / "make_audio_days2.py").read_text(encoding="utf-8")
+exec(d2[: d2.index("\nsfx = np.zeros")])  # synths: shutter crack whoosh thud chunk boom clang swish bounce clunk roar scrape chime swell wave hiss
 OUT = HERE / "ice"
 OUT.mkdir(exist_ok=True)
-LEN = 900
+data = json.loads((OUT / "sfx-cues.json").read_text(encoding="utf-8"))
+LEN = data["frames"]
 N = int(round(SR * LEN / FPS))
-
+fs = lambda f: f / FPS
+R = np.random.default_rng(5)
 sfx = np.zeros((N, 2))
-def keng(g=1.0, dull=0.0):
-    """glass impact: bright ring partials + thud; dull>0 damps the ring"""
-    parts = [note(f, 0.35 * g * (1 - 0.6 * dull), 0.6 - 0.3 * dull) for f in (1760, 2637, 3520)] + [thud(0.7 * g)]
-    n = max(len(x) for x in parts)
-    return sum(np.pad(x, (0, n - len(x))) for x in parts)
-def rumble(dur, g=1.0):
-    """stone ball rolling: low filtered noise with a slow wobble"""
+
+
+def ice_hit(g=1.0, bright=1.0):
+    """a pick into hard ice: a sharp click, a short crunch, a glassy ring"""
+    n = int(0.45 * SR); t = tt(n)
+    click = bp(noise(n), 2500, 9000) * np.exp(-t * 70)
+    crunch = bp(noise(n), 600, 3000) * np.exp(-t * 22) * 0.6
+    ring = sum(np.sin(2 * np.pi * f * t) * np.exp(-t * d) for f, d in ((2300 * bright, 18), (3400 * bright, 24))) * 0.12
+    return g * (click + crunch + ring) * 0.9
+def creak(g=1.0, dur=1.4):
+    """ice under strain: a slow, low groan with grit"""
+    n = int(dur * SR); t = tt(n); f = 70 + 30 * np.sin(2 * np.pi * 0.7 * t)
+    x = np.sin(2 * np.pi * np.cumsum(f) / SR) * (0.6 + 0.4 * bp(noise(n), 40, 200)) + 0.3 * bp(noise(n), 300, 1200)
+    return g * x * np.sin(np.pi * t / dur) ** 2 * 0.5
+def shatter(g=1.0, dur=2.2):
+    """the wall goes: a deep boom, a wide crackle, a long shower of tinkling shards"""
     n = int(dur * SR); t = tt(n)
-    return g * lp(noise(n), 220) * (0.7 + 0.3 * np.sin(2 * np.pi * 2.3 * t)) * np.minimum(1, t / 0.15) * np.minimum(1, (dur - t) / 0.25) * 1.6
-def thunder(g=1.0):
-    parts = [boom(g, 2.2), 0.6 * crack(g), 0.5 * wave(2.0, g)]
-    n = max(len(x) for x in parts)
-    return sum(np.pad(x, (0, n - len(x))) for x in parts)
-def rumble(dur, g=1.0):
-    """stone ball rolling: low filtered noise with a slow wobble"""
+    tink = np.zeros(n)
+    for _ in range(140):
+        i = int(R.uniform(0, n * 0.85)); m = int(0.12 * SR); f = R.uniform(2500, 7000)
+        seg = np.sin(2 * np.pi * f * tt(m)) * np.exp(-tt(m) * R.uniform(25, 60)) * R.uniform(0.05, 0.2)
+        tink[i:i + m] += seg[: n - i]
+    crackle = bp(noise(n), 1500, 8000) * np.exp(-t * 3.5) * 0.7
+    return g * (crackle + tink * np.exp(-t * 0.6))
+def heartbeat(g=1.0, beats=3, bpm=70):
+    out = np.zeros(int((beats * 60 / bpm + 0.5) * SR))
+    for k in range(beats):
+        for dt, a in ((0.0, 1.0), (0.18, 0.7)):
+            s = thud(0.5 * a); i = int((k * 60 / bpm + dt) * SR); out[i:i + len(s)] += s[: len(out) - i]
+    return g * out
+def fire(g=1.0, dur=0.8):
+    n = int(dur * SR); x = np.zeros(n)
+    for _ in range(int(dur * 40)):
+        i = int(R.uniform(0, n - 400)); x[i:i + 400] += bp(noise(400), 1500, 6000) * np.exp(-tt(400) * 80) * R.uniform(0.1, 0.4)
+    return g * (x + lp(noise(n), 600) * 0.15) * np.sin(np.pi * tt(n) / dur)
+def breath(g=1.0, dur=1.2):
     n = int(dur * SR); t = tt(n)
-    return g * lp(noise(n), 220) * (0.7 + 0.3 * np.sin(2 * np.pi * 2.3 * t)) * np.minimum(1, t / 0.15) * np.minimum(1, (dur - t) / 0.25) * 1.6
-def thunder(g=1.0):
-    parts = [boom(g, 2.2), 0.6 * crack(g), 0.5 * wave(2.0, g)]
-    n = max(len(x) for x in parts)
-    return sum(np.pad(x, (0, n - len(x))) for x in parts)
-def tick(g=1.0):
-    x, y = 0.6 * crack(0.25 * g), note(3520, 0.12 * g, 0.12)
-    n = max(len(x), len(y))
-    return np.pad(x, (0, n - len(x))) + np.pad(y, (0, n - len(y)))
-def icesnap(g=1.0, f=1900):
-    """lake ice crack: sharp snap + a descending ringing 'pew'"""
+    return g * bp(noise(n), 300, 2200) * np.sin(np.pi * t / dur) ** 2 * 0.35
+def cup(g=1.0):
     n = int(0.5 * SR); t = tt(n)
-    pew = g * 0.35 * np.sin(2 * np.pi * (f * t - 900 * t * t)) * np.exp(-t / 0.12)
-    x = crack(0.5 * g); m = max(len(x), n)
-    return np.pad(x, (0, m - len(x))) + np.pad(pew, (0, m - n))
-def splash_(g=1.0):
-    return splash(g) if 'splash' in globals() else hiss(0.6, g)
-CUES = [(wave(30.0, 0.05), 0, 0.0), (hiss(30.0, 0.03), 0, 0.0)]
-CUES += [(thud(0.3), 0, -0.2), (thud(0.3), 2, 0.2), (icesnap(1.0), 0, 0.0), (scrape(0.8, 0.12), 2, 0.0), (pop(0.3), 3, 0.0), (pop(0.2), 6, 0.2), (scrape(0.2, 0.2), 8, -0.1), (scrape(0.2, 0.2), 10, 0.2)]
-CUES += [(rumble(1.4, 0.25), 40, 0.0)] + [(icesnap(0.25, 2400 + 200 * (k % 3)), f, ((k * 5) % 9 - 4) / 5) for k, f in enumerate(range(44, 81, 6))]
-CUES += [(thud(0.18), f, 0.3) for f in range(44, 125, 5)] + [(tick(0.25), f + 1, 0.3) for f in range(84, 125, 5)] + [(hiss(1.6, 0.12), 76, 0.3)]
-CUES += [(rumble(1.0, 0.35), 96, 0.0), (hiss(0.8, 0.1), 100, 0.0), (pop(0.2), 118, 0.0)] + [(thud(0.15), f, -0.2) for f in range(152, 167, 5)]
-CUES += [(whoosh(0.3, 0.3, 900), 168, 0.0), (whoosh(0.8, 0.2, 500), 170, 0.0), (thud(0.6), 190, 0.0), (icesnap(0.9, 1700), 190, 0.0), (crack(0.8), 194, 0.0), (boom(0.3, 0.6), 194, 0.0), (splash_(0.9), 194, 0.0), (hiss(0.7, 0.18), 195, 0.0), (splash_(0.35), 205, 0.1)]
-CUES += [(icesnap(0.5, 2100), 222, -0.3), (scrape(0.8, 0.1), 222, -0.3), (pop(0.15), 224, -0.3), (pop(0.25), 240, -0.3), (scrape(1.3, 0.15), 250, -0.3), (hiss(1.0, 0.06), 262, -0.3)]
-CUES += [(scrape(0.18, 0.12), f, 0.0) for f in range(292, 336, 11)] + [(hiss(0.25, 0.06), f, 0.0) for f in (296, 318)] + [(tick(0.12), f, 0.1) for f in (300, 314, 328)]
-CUES += [(pop(0.25), 340, 0.3), (laugh(0.25, 0.4), 342, 0.3)] + [(thud(0.18), f, 0.2) for f in range(392, 431, 5)] + [(icesnap(0.8, 1800), 431, 0.2), (crack(0.7), 436, 0.2), (splash_(0.9), 436, 0.2), (hiss(0.8, 0.15), 437, 0.2), (splash_(0.3), 452, 0.2), (splash_(0.3), 462, 0.2)]
-CUES += [(whoosh(1.2, 0.2, 700), 462, 0.0)] + [(scrape(0.06, 0.1), f, 0.0) for f in range(464, 500, 4)]
-CUES += [(hiss(0.9, 0.18), 506, 0.0)] + [(icesnap(0.3 + 0.05 * k, 2200), f, 0.0) for k, f in enumerate(range(508, 534, 5))] + [(icesnap(0.9, 2600), 533, 0.0), (hiss(1.1, 0.06), 515, 0.0)]
-CUES += [(icesnap(0.18, 1500), f, 0.0) for f in (551, 560, 569, 578, 587)] + [(scrape(0.1, 0.07), f, 0.0) for f in range(549, 593, 11)] + [(pop(0.25), 562, 0.2)]
-CUES += [(boom(1.0, 2.2), 600, 0.0), (crack(1.0), 600, 0.0), (icesnap(1.2, 1600), 600, 0.0), (rumble(2.0, 0.9), 600, 0.0), (roar(0.4, 0.4), 600, 0.0)] + [(icesnap(0.4, 1800 + 150 * (k % 4)), f, ((k * 7) % 9 - 4) / 5) for k, f in enumerate(range(603, 641, 4))] + [(hiss(1.5, 0.2), 604, 0.0)]
-CUES += [(thud(0.25), f, 0.0) for f in (640, 650, 660)] + [(hiss(0.2, 0.15), f, 0.0) for f in (642, 652)] + [(thud(0.35), 668, 0.0), (scrape(0.2, 0.2), 676, 0.0)]
-CUES += [(scrape(0.5, 0.2), 684, 0.0), (hiss(0.6, 0.15), 686, 0.0), (splash_(0.4), 690, 0.0), (thud(0.25), 697, 0.0)]
-CUES += [(tick(0.1), f, -0.2) for f in range(704, 790, 5)] + [(swell(3.0, 0.4), 716, 0.0), (scrape(0.15, 0.15), 722, 0.2), (whoosh(0.4, 0.3, 1100), 732, 0.2), (splash_(0.3), 746, 0.4)] + [(scrape(0.15, 0.15), f, 0.3) for f in range(752, 787, 9)] + [(pop(0.12), 748, -0.5), (scrape(0.4, 0.2), 786, 0.3)]
-CUES += [(pop(0.3), 796, 0.0), (chime(0.5, 1568), 796, 0.0), (pop(0.3), 862, 0.0), (chime(0.5, 2093), 862, 0.0), (whoosh(0.7, 0.2, 800), 860, 0.0), (icesnap(0.8, 1900), 878, 0.0), (scrape(0.7, 0.1), 880, 0.0)]
-for sig, f, pan in CUES: put(sfx, sig, fs(f), pan=pan)
+    return g * (bp(noise(n), 400, 2500) * np.exp(-t * 18) + lp(noise(n), 900) * np.exp(-t * 6) * 0.4)
+def bubble_pop(g=1.0):
+    n = int(0.12 * SR); t = tt(n); f = 600 + 900 * t / 0.12
+    return g * np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 30) * 0.3
+def shiver(g=1.0, dur=1.0):
+    n = int(dur * SR); t = tt(n)
+    return g * bp(noise(n), 2000, 6000) * (0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 14 * t))) * 0.12
+
+def mat_roll(g=1.0, dur=1.1):
+    """a foam mat unrolling on ice: a soft brushing slide that slows down, a small flop at the end"""
+    n = int(dur * SR); t = tt(n)
+    x = bp(noise(n), 200, 1500) * np.exp(-t * 1.6) * 0.5
+    end = int(0.95 * SR); x[end:end + int(0.1 * SR)] += lp(noise(int(0.1 * SR)), 300)[: n - end] * np.exp(-tt(int(0.1 * SR)) * 40)[: n - end] * 0.8
+    return g * x
+
+SYN = {
+    "ice_hit_fast": lambda: ice_hit(0.55, 1.1), "ice_hit": lambda: ice_hit(0.7), "ice_hit_big": lambda: ice_hit(1.0, 0.85),
+    "bubble": lambda: bubble_pop(0.8), "pick_drop": lambda: clang(0.45), "shiver": lambda: shiver(0.8, 0.9),
+    "fire": lambda: fire(0.7, 0.8), "whoosh": lambda: whoosh(0.5, 0.6), "kneel": lambda: thud(0.5),
+    "heartbeat": lambda: heartbeat(0.9, 3, 66), "dive": lambda: whoosh(0.7, 0.9, 900), "creak": lambda: creak(0.9, 1.6),
+    "whoosh_out": lambda: whoosh(0.5, 0.6, 1600), "breath": lambda: breath(0.9, 1.2), "crack": lambda: crack(0.9),
+    "cup_drop": lambda: cup(0.8), "silence": lambda: np.zeros(10), "burst": lambda: shatter(1.0, 2.4),
+    "chime": lambda: chime(0.6, 1568), "steps": lambda: np.zeros(10), "chime_soft": lambda: chime(0.4, 1047),
+    "mat": lambda: mat_roll(0.8), "tap": lambda: ice_hit(1.0, 0.8), "lift": lambda: breath(0.7, 0.9), "hop": lambda: thud(0.35),
+}
+for f, name in data["cues"]:
+    put(sfx, SYN[name](), fs(f), pan=float(R.uniform(-0.2, 0.2)))
+put(sfx, boom(1.0, 1.6), fs(608))
+put(sfx, swell(1.6, 0.5), fs(600))  # the tap at 608 = the drop
+# the cave: low wind under everything until the wall goes, then open air
+bed_n = int(fs(608) * SR)
+wind = lp(noise(bed_n), 500) * 0.06 * (0.7 + 0.3 * np.sin(2 * np.pi * 0.13 * tt(bed_n)))
+sfx[:bed_n] += np.stack([wind, wind], 1)
+air_n = N - bed_n
+air = lp(noise(air_n), 2500) * 0.03 * np.minimum(1, tt(air_n) / 1.0)
+sfx[bed_n:] += np.stack([air, air], 1)
+# the held breath before the last hit: duck everything 578-606
+a, b = int(fs(578) * SR), int(fs(606) * SR)
+sfx[a:b] *= np.linspace(1, 0.15, b - a)[:, None]
 
 
 def master(y):

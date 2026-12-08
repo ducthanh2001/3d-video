@@ -1,36 +1,23 @@
-// "WHO MAKES IT OFF THE ICE?" (SCRIPT-ice.md): ONE continuous scene on a frozen lake, 900 frames = 30 s. Four racers, the
-// ice cracks, each loses his own way; the slowest one crawls home and pulls the others out. FUNK UNIVERSO from 0:00
-// (build 8-17.5 s, near-silence 18.3-20 s, DROP = frame 600 = the lake shatters). Timeline + sound cues: scene.tsx header.
+// "Effort + Patience = Breakthrough" (SCRIPT-effort-patience-ice.md v3): one continuous scene, 810 frames = 27 s, 1080x1920, no sound
+// (the user lays FUNK UNIVERSO in YouTube; audio/make_audio_ice.py makes the SFX track).
 import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
-import { KitDefs, Vignette } from "../../kit/materials";
-import { setCamOverride } from "./cam";
-import { IceScene } from "./scene";
-import { FRAMES } from "./tl";
+import { Grain, KitDefs, Vignette } from "../../kit/materials";
+import { ICE_FRAMES } from "./events";
+import { IceDefs, IceScene, IceWords } from "./scene";
 
-export const ICE_FRAMES = FRAMES;
-export const BlurDefs: React.FC = () => (
-  <defs>
-    {[4, 6, 16, 30].map((s) => (
-      <filter key={s} id={`yc-b${s}`} filterUnits="userSpaceOnUse" x={-20000} y={-20000} width={40000} height={40000}><feGaussianBlur stdDeviation={s} /></filter>
-    ))}
-  </defs>
+export { ICE_FRAMES };
+export const IceFrame: React.FC<{ f: number }> = ({ f }) => (
+  <AbsoluteFill style={{ background: "#000" }}>
+    <svg width={1080} height={1920} viewBox="0 0 1080 1920">
+      <KitDefs />
+      <IceDefs />
+      <rect x={0} y={0} width={1080} height={1920} fill="#05080d" />
+      <IceScene f={f} />
+      <Vignette a={0.5} />
+      <Grain f={f} a={0.05} />
+      <IceWords f={f} />
+    </svg>
+  </AbsoluteFill>
 );
-export const IceFrame: React.FC<{ t: number }> = ({ t }) => {
-  setCamOverride(null);
-  return (
-    <AbsoluteFill style={{ background: "#0b1322" }}>
-      <svg width={1080} height={1920} viewBox="0 0 1080 1920">
-        <KitDefs />
-        <BlurDefs />
-        <rect x={0} y={0} width={1080} height={1920} fill="#0b1322" />
-        <IceScene t={t} />
-        <Vignette a={0.3} />
-      </svg>
-    </AbsoluteFill>
-  );
-};
-export const IceFilm: React.FC = () => <IceFrame t={useCurrentFrame()} />;
-/** phone parts <= 15 s */
-export const ICE_PARTS: [number, number][] = [[0, 450], [450, 900]];
-export const IcePart: React.FC<{ part: number }> = ({ part }) => <IceFrame t={useCurrentFrame() + ICE_PARTS[part][0]} />;
+export const IceFilm: React.FC = () => <IceFrame f={useCurrentFrame()} />;

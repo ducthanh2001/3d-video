@@ -1,39 +1,27 @@
-// Thumbnail (BEFORE / AFTER panels): top = the four on the cracking ice (frame ~70, the spider web spreading) with
-// "WHO SURVIVES?"; bottom = DISCIPLINE flat on the bank hauling TALENT out of the water with the branch (frame ~690) and
-// "THE SLOWEST WON" (SLOWEST in gold).
+// Thumbnail 1080x1920 (composition IceThumb): top half = DAY 120, YOU leaning on the pick, worn out, the ice still there;
+// bottom half = DAY 121, the last layer gone, YOU jumping for joy in the sunlight. Text kept inside the channel grid safe zone (the grid crops ~150 px top and bottom).
 import React from "react";
 import { AbsoluteFill } from "remotion";
-import { KitDefs, Vignette } from "../../kit/materials";
-import { BlurDefs } from "./Film";
-import { lookAt, setCamOverride } from "./cam";
-import { IceScene } from "./scene";
-import { GOLD, SANS } from "./tl";
+import { Grain, KitDefs, Vignette } from "../../kit/materials";
+import { IceDefs, IceScene } from "./scene";
 
-const TOP_T = 60, BOT_T = 692;
-const TOP_CAM = lookAt([-161.5, 4.4, 1.0], [-160.6, 0.5, 11.2], 850);
-const BOT_CAM = lookAt([-0.75, 0.9, 12.6], [-0.75, 0.3, 8.9], 1080);
-export const IceThumb: React.FC = () => {
-  setCamOverride(null);
-  const IMPACT = `Impact, ${SANS}`;
-  return (
-    <AbsoluteFill style={{ background: "#000" }}>
-      <svg width={1080} height={1920} viewBox="0 0 1080 1920">
-        <KitDefs />
-        <BlurDefs />
-        <defs>
-          <clipPath id="ic-th-top"><rect x={0} y={0} width={1080} height={960} /></clipPath>
-          <clipPath id="ic-th-bot"><rect x={0} y={960} width={1080} height={960} /></clipPath>
-        </defs>
-        <g clipPath="url(#ic-th-top)"><g transform="translate(0 -420)"><IceScene t={TOP_T} hud={false} cam={TOP_CAM} /></g></g>
-        <g clipPath="url(#ic-th-bot)"><g transform="translate(0 420)"><IceScene t={BOT_T} hud={false} cam={BOT_CAM} labels={false} /></g></g>
-        <Vignette a={0.15} />
-        <rect x={0} y={0} width={1080} height={190} fill="#000" opacity={0.7} />
-        <text x={540} y={145} textAnchor="middle" fontFamily={IMPACT} fontWeight={900} fontSize={136} fill="#fff" stroke="#000" strokeWidth={14} paintOrder="stroke">WHO SURVIVES?</text>
-        <rect x={0} y={900} width={1080} height={180} fill="#000" />
-        <text x={540} y={1035} textAnchor="middle" fontFamily={IMPACT} fontWeight={900} fontSize={128} stroke="#000" strokeWidth={16} paintOrder="stroke">
-          <tspan fill="#fff">THE </tspan><tspan fill={GOLD}>SLOWEST</tspan><tspan fill="#fff"> WON</tspan>
-        </text>
-      </svg>
-    </AbsoluteFill>
-  );
-};
+const GOLD = "#f2b640", WHITE = "#f4f4f2";
+const st = { stroke: "#000", strokeWidth: 16, paintOrder: "stroke" as const, strokeLinejoin: "round" as const };
+export const IceThumb: React.FC = () => (
+  <AbsoluteFill style={{ background: "#000" }}>
+    <svg width={1080} height={1920} viewBox="0 0 1080 1920">
+      <KitDefs /><IceDefs />
+      <defs><clipPath id="th-top"><rect x={0} y={0} width={1080} height={960} /></clipPath><clipPath id="th-bot"><rect x={0} y={960} width={1080} height={960} /></clipPath></defs>
+      <g clipPath="url(#th-top)"><g transform="translate(0 -330)"><IceScene f={386} /></g></g>
+      <g clipPath="url(#th-bot)"><g transform="translate(0 340)"><IceScene f={655} /></g></g>
+      <rect x={0} y={950} width={1080} height={20} fill="#000" />
+      <Vignette a={0.45} />
+      <Grain f={3} a={0.04} />
+      <g fontFamily='Impact, "Arial Narrow", sans-serif' textAnchor="middle" letterSpacing={3}>
+        <text x={540} y={230} fontSize={120} fill={WHITE} {...st}>DAY 120:</text>
+        <text x={540} y={352} fontSize={120} fill="#ff4b3e" {...st}>STILL ICE.</text>
+        <text x={540} y={1690} fontSize={170} fill={GOLD} {...st}>DAY 121.</text>
+      </g>
+    </svg>
+  </AbsoluteFill>
+);
