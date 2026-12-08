@@ -125,6 +125,16 @@ import { PDHudTest } from "./episodes/pushdown/test_hud";
 import { AvalancheFilm, AvalanchePart, AVALANCHE_FRAMES } from "./episodes/avalanche/Film";
 import { GarageFilm, GarageRoomTest, GARAGE_FRAMES } from "./episodes/garage/Film";
 import { QuicksandFilm, QUICKSAND_FRAMES } from "./episodes/quicksand/Film";
+import { FireMoneyFilm, FIREMONEY_FRAMES } from "./episodes/firemoney/Film";
+import { TimeMoneyFilm, TIMEMONEY_FRAMES } from "./episodes/timemoney/Film";
+import { SkipFilm, SKIP_FRAMES } from "./episodes/skip/Film";
+import { AvatarFilm, AVATAR_FRAMES } from "./episodes/avatar/Film";
+import { Car3amFilm, CAR3AM_FRAMES } from "./episodes/car3am/Film";
+import { BuryFilm, BURY_FRAMES } from "./episodes/bury/Film";
+import { SlingFilm, SLING_FRAMES } from "./episodes/sling/Film";
+import { LightsFilm, LIGHTS_FRAMES } from "./episodes/lights/Film";
+import { ShotsFilm, SHOTS_FRAMES } from "./episodes/shots/Film";
+import { MazeFilm, MAZE_FRAMES } from "./episodes/maze/Film";
 import { AVWorldTest } from "./episodes/avalanche/test_world";
 import { AVSnowTest } from "./episodes/avalanche/test_snow";
 import { AVTopTest } from "./episodes/avalanche/test_top";
@@ -284,6 +294,16 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="PDMotionTest" component={PDMotionTest} durationInFrames={PUSHDOWN_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="PDWorldTest" component={PDWorldTest} durationInFrames={PUSHDOWN_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="PDHudTest" component={PDHudTest} durationInFrames={PUSHDOWN_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="FireMoneyFilm" component={FireMoneyFilm} durationInFrames={FIREMONEY_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="TimeMoneyFilm" component={TimeMoneyFilm} durationInFrames={TIMEMONEY_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="SkipFilm" component={SkipFilm} durationInFrames={SKIP_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="AvatarFilm" component={AvatarFilm} durationInFrames={AVATAR_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="Car3amFilm" component={Car3amFilm} durationInFrames={CAR3AM_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="BuryFilm" component={BuryFilm} durationInFrames={BURY_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="SlingFilm" component={SlingFilm} durationInFrames={SLING_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="LightsFilm" component={LightsFilm} durationInFrames={LIGHTS_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="ShotsFilm" component={ShotsFilm} durationInFrames={SHOTS_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="MazeFilm" component={MazeFilm} durationInFrames={MAZE_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="QuicksandFilm" component={QuicksandFilm} durationInFrames={QUICKSAND_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="GarageFilm" component={GarageFilm} durationInFrames={GARAGE_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="GarageRoomTest" component={GarageRoomTest} defaultProps={{ id: "reunion", offset: 0 }} durationInFrames={GARAGE_FRAMES} fps={30} width={1080} height={1920} />

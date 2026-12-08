@@ -40,9 +40,6 @@
 - [Own used ideas](own-used-ideas.md) — objects/themes already in the user's SCRIPT-*.md; check + grep before any pitch
 - [Script ideas log](script-ideas-log.md) — ideas already pitched to the user (2026-11-09 list of 7) so none is repeated
 - [Scripts cite the visual library](script-uses-visual-library.md) — every vignette names its template + competitor reference + what we change, then passes the 8-point logic test
-- [Long-form research](longform-research.md) — competitors have no long videos; ref channels 8-15 min; ideas pitched 2026-11-20 for our first long video
-- [Long-form packaging rule](feedback-longform-packaging.md) — user: every long video = title + thumbnail + first 30 s checked as one promise (6-point checklist)
-- [Long-form visual bar](feedback-longform-visuals.md) — many angles cut on words, dressed sets, chairs under sitters, running captions, doubt before help
 - [Lift formula](lift-formula.md) — 'Pressure can crush you. Or lift you.' 26.7K/8h, 77% stayed: one hero, big threat + mocking at frame 0, escalating danger, enemies' weapon becomes his tool on the drop, loop
 - [Approve script before build](approve-script-before-build.md) — user: never start building/rendering until they explicitly approve the full script
 - [Competitor Simply top-9](competitor-simply-top9.md) — 9 million-view shorts: big body in trouble at frame 0, universal feeling, zoom-out reframe; avoid-list
@@ -63,3 +60,14 @@
 - [Competitor newest 12/01](competitor-new-1201.md) — Simply: one-hero life story + mocker line + ironic reversal (doctor 3.2M); 2.5D lit rooms beat true 3D (163K)
 - [Competitor + ours 12/03](competitor-new-1203.md) — Simply doctor 14M, mindframe 365-day lifting 746K; our garage 6.1K vs own 25 s risk-jump 27.8K/day: short + f0 action wins for us
 - [Competitor Varkyn](competitor-varkyn.md) — 18K-sub channel, 4 stacked neon trait lanes, 'Who Escapes Prison?' 6.8M/1 day; scenarios they used
+- [Long-form research](longform-research.md) — competitors have no long videos; ref channels 8-15 min; ideas pitched 2026-11-20 for our first long video
+- [Long-form packaging rule](feedback-longform-packaging.md) — user: every long video = title + thumbnail + first 30 s checked as one promise (6-point checklist)
+- [Long-form visual bar](feedback-longform-visuals.md) — many angles cut on words, dressed sets, chairs under sitters, running captions, doubt before help
+- [Couples figure look](feedback-couples-figure-look.md) — couples/money episodes: our white round-head figures + wife in red dress (samesalary/figs.tsx), not the reference's look
+- [Episode VALET (Pixar AI)](episode-valet-pixar.md) — approved 22 s silent Pixar short, both fake rich on a date; Z-Image -> Qwen-Edit -> Wan pipeline in experiments/valet
+- [Phone safe area](feedback-phone-safe-area.md) — keep titles/sentences between y≈270 and 1650 (FB/YT UI covers top ~250, bottom ~300); scale the scene down if needed
+- [Episode TONIGHT'S ON ME](episode-tonight-on-me.md) — approved sponge-in-wallet Pixar short with lip-synced dialogue (S2V); experiments/tonight
+- [Competitor neuronvisuals](competitor-neuronvisuals.md) — 114 TikToks: <=20 s median 553K vs long 6K; 12-13 s two-lane + counter; fetch via TikTok (IG blocked)
+- [viral-shorts skill](viral-shorts-skill.md) — video-ai/.claude/skills/viral-shorts: 3 formats (N/F1/F2) + million-view gate + losing patterns from neuron, mindframe, Simply; use for every new short
+- [Rotate themes](feedback-rotate-themes.md) — user: SKIP BUTTON repeated the last episode's 'time can't come back' theme; next episode must have a different core message
+- [Look v3 (Simply level)](feedback-look-v3-simply.md) — user 12-07: our renders not distinctive vs Simply 6M; colour + dense sets + big crisp hero object + mirror floor + fill frame + counters on objects; look-test still first

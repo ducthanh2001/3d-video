@@ -54,3 +54,23 @@ They redraw metaphors that already worked (bad-day chart ×3, Motivation vs Disc
 **How to apply:** grep this avoid-list plus [[own-used-ideas]] before pitching. Prefer a universal feeling over a noun, a big body in trouble at frame 0, and at least one zoom-out reframe.
 
 Related: [[competitor-2m-structure]], [[competitor-visual-library]], [[competitor-mindframe]].
+
+**2026-12-06 re-list (199 Shorts):**
+- Top: Work smart 38M, Make it happen 31M, Best Revenge 19M, Great Things Start Small 13M.
+- Newest hit: Discipline Now, Freedom Later 3.2M. A mocker opens it, then EASY NOW / HARD NOW lanes flip to HARD LATER / EASY
+  LATER.
+- Flops:
+  - Rise. Get Stronger. 90K (aura, no opponent);
+  - "You Don't Understand My Pain" 91K (dialogue/history);
+  - Every Failure Is a Step Up 209K (icon metaphors);
+  - Obsession Never Stops 236K (a race with no question);
+  - Life Doesn't Get Easier 268K (LIFE boulder).
+- Analysis: viral-shorts/references/competitors-yt.md.
+
+**2026-12-07, Simply's newest: "Done Is Better Than Perfect" (AYezsLmT9Js) = 6.06M views in about 1 day, 37 s.**
+- **Set:** one continuous night launch pad (city skyline, moon = the goal) on a glossy black MIRROR floor that reflects everything: rockets, fire, figures. This is the "3D" look the user noticed; it is 2.5D plus a strong mirror reflection.
+- **Labels and frame 0:** labels ACTION TAKER / PERFECTIONIST. At frame 0 a giant perfect rocket stands next to a tiny crude one, which is already being lit.
+- **The action taker** launches rockets #1-#7. The number is painted on each rocket and serves as the counter. Each one fails in a different funny way: fizzles, loops back and crashes, explodes, he rides one, a parachute. Each rocket is bigger. #7 climbs straight to the moon and the camera follows it up.
+- **The perfectionist** keeps polishing and measuring, and his rocket never leaves the pad.
+- **No words** beyond the labels.
+- Frames: out/_ref/ayez.

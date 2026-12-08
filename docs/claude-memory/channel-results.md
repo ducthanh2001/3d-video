@@ -228,3 +228,13 @@ Weak spot: viewers leave around the middle (55% viewed): 36 s is long; tighten t
 2026-12-02) 27.8K / 365 likes at ~1 day; "You're not behind. You're on your own clock." (e25L83VefXE, 45 s, garage) 6.1K / 125 likes
 at ~2 days; "Who survives to the top?" 16K; "Who falls first?" 29K. Diagnosis in [[competitor-new-1203]]: the 45 s wide-room story
 under-performs; the short top-caption flip with action at frame 0 is the current winner. Stayed % still needed from Studio.
+
+2026-12-06 18:10 VN, "Money comes back. Time doesn't." (timemoney, 0:21, posted 2026-12-05 23:01 VN; Studio screenshots):
+- Views 34.7K (Studio: +27.8K above typical). Engaged views 15.2K. Stayed to watch 71.0 %.
+- Average view duration 0:23 on a 0:21 film (rewatches). Watch time 109 h. Likes 324 (2.1 % of engaged views). Shares 6.
+  Subscribers +20.
+- Last 60 min: 81 views (Shorts feed 68, YouTube search 9). The curve went flat from about midday on day 1.
+- Diagnosis: the first family-theme Short on the channel is a hit (>= 70 % stayed, rewatch AVD), unlike the couples/money
+  two-lane films (2-5K). It kept the channel formula: one hero, AGE counter, the cost seen, a dark payoff (Death), loop.
+  So a family LIFE LESSON told with our formula works on YT; a couples meme / DEMIC look did not.
+- Weak point: shares 6, so add a share line in the caption ("Send this to your dad").

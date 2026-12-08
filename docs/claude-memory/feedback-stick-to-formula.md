@@ -40,3 +40,5 @@ money + couples to cold viewers (DEMIC's genre). Rule: couples/money two-lane fi
 franchise → @YourselfStories.
 
 Related: [[lift-formula]], [[feedback-power-look-only]], [[competitor-demic]], [[retention-keys]].
+
+**2026-12-06 update:** "Money comes back. Time doesn't." (family: dad, daughter and Death, AGE counter) got 34.7K views and 71 % stayed in 19 h, a hit. A family theme works on YT when it is a life lesson told in our formula (one hero, a counter, a visible cost, a strong payoff, a loop). Couples/money memes in the DEMIC look still go to FB. See [[channel-results]].

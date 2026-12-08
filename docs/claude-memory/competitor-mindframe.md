@@ -73,3 +73,13 @@ Talent vs Hard Work 705K. Non-race solo ones stay low: Everything Has Its Time 1
   Anger "MORE! MORE!" "I'LL WIN" climbs fast in red, then is left red-outlined while Focus rises glowing gold between the mockers. "WHICH ONE ARE YOU?".
 Rules taken: same task + same obstacle in every lane; reactions to the SAME setback show the trait; the quitter leaves at ~25%; a tool breaks at ~40%; a
 2nd/3rd harder wall; the payoff is a NEW lit world revealed behind the obstacle; 26-35 s; one red keyword per line; question title with one gold/red word.
+
+**2026-12-06 re-list (19 Shorts):**
+- Hits: 365 Days on One Bar 30M; The Mine 25M; They Tried to Stop Him 6.2M; They Laughed. He Kept Going. 3.5M; Fear vs Focus
+  vs Anger: who gets out? 3.4M (26 s); Who's Still Running 2.9M; who breaks through? 2.1M.
+- Flops:
+  - Everyone Wants the Top 45K (quote vignettes);
+  - Everyone Sees The Win 102K (a montage);
+  - They Tried to Stop Him Pt. 2 104K (a sequel, 47 s);
+  - Work in Silence 351K (busy colour sets).
+- Analysis: video-ai/.claude/skills/viral-shorts/references/competitors-yt.md.

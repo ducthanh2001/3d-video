@@ -30,3 +30,8 @@ Related: [[feedback-power-look-only]], [[feedback-stick-to-formula]], [[competit
 - Use about 10 shots in about 23 s, each held at least 2 s and each with its own eased move.
 - Use this framing vocabulary: ECU on the action, then a track-along reveal; stage wide for cause and effect; a dutch close-up for reactions; low foreground framing; a phone-screen POV; a push-in from below; a very wide scale reveal at the drop; a tilt-up into the dawn.
 - Keep the stage wide for every cut/effect beat.
+
+**2026-12-05 addition:** for TIME/MONEY (src/episodes/timemoney) the user asked for "bối cảnh 3D, nhân vật 2D". Built as 2.5D in SVG,
+not three.js: lit top faces of the slab/steps in perspective to a vanishing point at the camera centre, wood front faces, risers,
+a top spotlight cone with dust, a parallax backdrop (0.4x camera), one continuous stage with one pan + one pull-back. Fast to build
+(4 agents, ~25 min) and keeps the 2D white figures. Prefer this 2.5D route whenever "3D set" is asked again.

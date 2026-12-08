@@ -128,7 +128,7 @@ the trophy / sprout vs tree) and asked to optimise + build. Built as SMALL TODAY
 `src/episodes/smallnow/Growth.tsx`, compositions GrowDesk/GrowAlarm/GrowStorm/GrowRope/GrowSprout, clips `out/grow/scene1-desk.mp4`…
 `scene5-sprout.mp4` + `all-scenes.mp4`). Swapped the boulder (dup of published "Hard work pushes" + competitor) for a storm climb that ends
 above the clouds, and the stairs+trophy (dup of competitor ONE DAY/DAY ONE + own SAME HOURS) for a knotted rope, one knot a day. Kept the
-alarm (own TOMORROW used it) but added the "5 MIN × 365 = 30 HOURS / YEAR" payoff. Awaiting the user's review.
+alarm (own TOMORROW used it) but added the "5 MIN × 365 = 30 HOURS / YEAR" payoff. REVISED 2026-12-08 (user): both start OUTSIDE the maze at a south entrance; AT sprints straight in at frame 0, P sits on a bench outside planning (no tape-measure beat), climbs it to look over the hedges, enters at 330; notebook inserts made much bigger + bolder (~560x740, v.7 on the right so it never covers the X being drawn). Re-rendered, awaiting review.
 PITCHED 2026-11-19 (after THE GAP flopped at 67.5% stayed; user asked for 22-26 s scripts using burden imagery like mindframe's
 "They Tried to Stop Him" 2.3M: PRESSURE boulder, CRITICISM crowd, DOUBT word-arrows, LIFE hammer). File SCRIPT-next-ideas-2026-11-19.md:
 1 Their arrows became my ladder (doubters' arrows = climbing pegs; recommended) · 2 They added weight. I got stronger (doubt bags in a
@@ -398,3 +398,158 @@ Channel on 2026-12-01: "Who survives to the top?" 5.9K; "Who falls first?" 29K.
   OVERTHINKING branch snaps, OUT LATE. End "THE HARDER YOU FIGHT IT, THE FASTER IT TAKES YOU." / WHICH ONE ARE YOU?. Awaiting approval.
   v2 (user: 'any action?'): SANDSTORM wall chases them in at f0 and buries whoever is still in at 27 s; EGO leap + crash, face-plant; PANIC sand-swimming; OVERTHINKING lunge + snapped branch; DISCIPLINE belt lasso (miss, hit), hand-over-hand climb out, braces as the storm hits: OUT 1ST; dust hides his lane 17-22 s. 37 s. v1 kept as SCRIPT-quicksand-v1.md. Lesson: contest scripts need an action beat every 3-4 s and an ACTIVE hero climax, not only a passive 'calm' win.
   BUILT 2026-12-03: src/episodes/quicksand (1110 f = 37 s, 6 agents: world/fx/castA neon figs+EGO+PANIC/castB DISCIPLINE+OVERTHINKING/hud/audio). Outputs out/quicksand: quicksand_sfx-only.mp4, thumbnail.jpg (4 lanes at 21 s, gold '?' on DISCIPLINE, ONLY ONE GETS OUT), youtube-text.txt. Lesson: the storm FX first covered whole lanes from 3 s; fixed with an accelerating stormX (t^2.2) and light haze ahead of the wall.
+2026-12-05: the user sent a screen recording of neuronvisuals' couples Short (13 s, 27.5K likes, 10.5K sends, "Fast love burns
+hot. Slow love keeps you warm."): 2 stacked lanes ALL AT ONCE / A LITTLE EVERY DAY, same couple by a campfire, shared rolling
+DAY counter, "I LOVE YOU!" early vs "I LOVE YOU." day 365, "YOU'VE CHANGED." in the dark (out/_ref/rec1205). Asked for a
+couples + money version: pitched video-ai/SCRIPT-lights-money.md v1 (18 s): SPEND IT ALL / SAVE A LITTLE, same $3,000 payday,
+top lane bright spree then power cut "WHERE DID IT GO?", bottom one bill a day into one jar, lamps grow, day 365 jar full + key
+OUR HOME, "WE'RE RICH!" (day 1) vs "WE'RE RICH." (day 365). Campfire not reused (own-used). Status: awaiting approval.
+  v2 (user: v1 too many images; keep it simple, the couple tending a small fire bit by bit): campfire + woodpile tagged $3,000 (money = wood), ALL AT ONCE / A LITTLE EVERY DAY, only 2 actions, 15 s, 'WE'RE RICH!' day 1 vs 'WE'RE RICH.' day 365, 'WHERE DID IT GO?' day 30. Lesson: when copying a viral 2-lane reference, keep ONE place, ONE object, TWO actions.
+  v3 (user: check meaning, stretch to 20 s): bottom pile GROWS each PAYDAY (savings visible, 'WE'RE RICH.' = warm fire + pile twice as big); WINTER STORM day 200 hits both lanes: top freezes, bottom feeds extra wood from the pile and stays warm (emergency fund). 20 s. v1/v2 kept as SCRIPT-lights-money-v1/-v2.md.
+  BUILT 2026-12-05: src/episodes/firemoney (600 f = 20 s, 6 agents; clay cream figures restyled from the reference, no faces). Outputs out/firemoney: firemoney_sfx-only.mp4, thumbnail.jpg (SAME PAYCHECK. / WHO'S RICH?, day-365 frame: grey couple apart vs warm couple), post-text.txt. Fixes during build: pile moved next to the bench (PILE 645, FIRE 850) so seated reach works; the fire rises only after the storm armful (424-440).
+  v4 BUILT 2026-12-05 (user: meaning text that builds into one sentence on top, a real storm embrace, more emotional dialogue): TOPLINE 'FAST MONEY BURNS HOT. / SLOW MONEY KEEPS YOU WARM.' builds word by word at 30/70/380/440; 13 bubbles incl. paired lines WE SHOULD'VE SAVED SOME. vs WE SAVED FOR THIS., I'M SO COLD. vs WE'RE WARM.; he kneels and holds her in the storm, snow only on him. Lesson: viewers want an on-screen sentence that states the meaning, building in step with the picture.
+
+- 2026-12-05 PITCHED "Money comes back. Time doesn't." (SCRIPT-time-money.md v1, 20 s), from the user's 2nd neuronvisuals recording
+  (15 s, 68.5K likes: man stacks money bags under an hourglass, offers a bag to the Reaper, refused, steps down into a pit;
+  frames out/_ref/rec1205b). Ours: Dad stacks bags, daughter (red dress, red ball) grows AGE 5/8/12/16/18 each time he says
+  "LATER.", leaves with a suitcase, pushes his bag back "I DIDN'T WANT MONEY, DAD.", loop to AGE 5. Awaiting approval.
+  v2 same day (user: the Reaper fits better): Dad AGE 35->80 counter, daughter grows and leaves down the steps; at 80 he turns
+  with the red ball "NOW I HAVE TIME." and Death waits where she left; "ONE MORE YEAR?" refused; loop to AGE 35. v1 kept as -v1.md.
+  BUILT 2026-12-05 (v2 approved): src/episodes/timemoney (tl.ts contract, world/props 2.5D set, castDad, castGirl+ball+figs kid,
+  death, hud; composition TimeMoneyFilm 600 f), audio/make_audio_timemoney.py (run with .venv/Scripts/python.exe), out/timemoney/
+  timemoney_sfx-only.mp4 + thumbnail.jpg (LATER. / TOO LATE.) + post-text.txt. Integration fixes: girl asks from x 865 (Dad was
+  covering her), DEATH.x 1660 (bag pushed into the robe), opening camera k 1.15, supply bag drawn in front of the girl.
+  v2.1 same day (user): the little girl (AGE 5) now lies curled behind Death holding her head, crying, from 506; camera = wide
+  pull-back (pile far above) 500-544, then a slow push-in on Dad + Death + the crying child to 572 (k 1.15); black dip cut to 566-578.
+  v2.2 same day (user clarified): the crying child must be behind Death FROM THE REVEAL (CRY 350-578), so Dad runs down with the
+  bag to buy HER back and Death refuses; pan framing widened (k 0.85 -> 0.95, cx 1320 -> 1400) to keep Dad, Death and her in frame;
+  child x1.2 + a faint red glow (red = time). Thumbnail bottom panel now shows her too.
+
+- 2026-12-06: the user sent a 3rd neuronvisuals recording (17 s, ~1.3M likes, 199K shares, 119K saves, song "Timeless"):
+  grey laughing crowd (onion-skin trails) on a low ledge | gap | tall cliff with labels on the wall WORK / DREAM / START A
+  BUSINESS / BUILD AN EMPIRE / SUCCESS + red flag; wide/close cuts every 2-3 s; he stands at the top; the crowd goes laughing ->
+  hands clasped (quiet) -> a yellow stream from the top hits the leader (pee-style revenge gag) -> they cover their heads, fade.
+  No captions. Frames: scratchpad rec3. Pitched ideas for the same skeleton: A COCONUT PALM (labels on the trunk, crowd in
+  the shade, at the top they beg "CAN I HAVE ONE?", a coconut bonks the leader) = recommended; B DRY WELL dug DOWN in a
+  drought, water geyser rains on the mockers; C reuse the timemoney 2.5D slab/steps set, champagne spray from the top.
+  Our own cliffs already used 3 times (cheat, luck, youcan) and the balloon (sandbags) -> not reused. Status: awaiting choice.
+  User chose A + "the gold SUCCESS coconut is kept, a red FAILED coconut is thrown down": video-ai/SCRIPT-coconut.md v1 (19 s,
+  skeleton A): climber at WORK at frame 0, leader "HE'LL FAIL.", slip at FALL, a falling dry frond becomes his foot loop,
+  frog climb past LEARN / KEEP GOING, gold twist, crowd cups hands ("NOW THEY WANT THE FRUIT."), red FAILED bonks the leader,
+  he sips SUCCESS with a straw. Status: awaiting approval.
+  v2 same day (user: score too low; frame 0 = ONE man sitting below laughing while the other already climbs; add a foot slip
+  and slide down): single mocker in a beach chair (chair tips over laughing, folds on him at the bonk); slip 1 at FALL = slides
+  down the whole trunk to the sand; slip 2 near the top = hangs by one hand (misdirect 52-62 %), saved by the foot loop;
+  top lines HE LAUGHED AT THE CLIMB. / NOW HE WANTS THE FRUIT.; 20 s; SUCCESs 49 -> 56. v1 kept as SCRIPT-coconut-v1.md.
+  v3 same day (user: after SUCCESS he turns to the mockers and drops several coconuts, one per head): three mockers in beach
+  chairs, lines "HE'LL FAIL." / "LOL." (films on phone) / "GIVE UP."; red coconuts FAILED / LOL / GIVE UP come back one per
+  owner: hit 1 clean (chair folds), hit 2 fast (phone flies), hit 3 dodged then rolls off the umbrella onto him (only shake).
+  21 s, SUCCESs 58. v2 kept as SCRIPT-coconut-v2.md.
+
+- 2026-12-06 PITCHED 5 scripts from the new viral-shorts skill (video-ai/SCRIPT-viral5.md), all 12-13 s, one stage:
+  1 "Everyone leans on Mom." (T6 loads KIDS/SCHOOL RUN/WORK/DINNER/BILLS/GRANDMA, clock 6 AM -> 11 PM, kid covers her with a
+  blanket "WHO CARRIES HER?"), 2 "January 1. The gym is full." (T2 six treadmills, JAN 1 -> MAR 1, muscle guy flies off,
+  slow beginner stays; post Dec 28-Jan 2), 3 "I lent him $50." (cobweb on the outstretched hand, DAY 365 "BRO. CAN I BORROW
+  100?"), 4 "Everyone saw the wedding cake." (T3 CAKE 38 rewinds through 37 fails), 5 "Packing for 3 days." (couple, she
+  packed for two). Dropped as repeats: leak/fixes (= Small leaks), "I'M FINE" (everyday-10). Status: awaiting choice.
+- 2026-12-06 v2 (user: the 5 felt not gripping enough; find the competitors' million-view formula): compared neuronvisuals 1M+
+  vs 2K-60K posts -> 6-point million-view gate (bet at f0, COUNTDOWN to a known moment, all lanes physical + visible, identity
+  labels, an extreme darkly funny choice, a surprising winner + line 2). v1 scored 1.5-3/6. Pitched video-ai/SCRIPT-viral-v2.md:
+  A "WHO'S STILL HERE ON MARCH 1?" (6 treadmills GEAR/PHONE/TIRED/EXCUSES/EGO/NEWBIE, countdown 59 days, EGO through the wall),
+  B "WHO TALKS TO HER FIRST?" (SHOW-OFF backflips into the cake, SMOOTH rejected, OVERTHINKER buried under thought blocks says
+  "HI.", gets the napkin), C "CAR DIES AT 3 AM. WHO SHOWS UP?" (battery 10 % -> 0, four friend windows, the party friend films
+  him, the QUIET ONE comes in pyjamas). A 30,000-days / Someday idea was dropped (overlaps with "Make the days count").
+- 2026-12-06 F2 pitch (user liked Simply's "Best Revenge Is Success" doctor film): adapted F2 rules = ONE set where time
+  passes in place (timemoney trick), 22-25 s, frame-0 action, AGE/YEAR counter, mocker returns NEEDING him, callback object.
+  The lesson: own-clock (same skeleton, 45 s, several sets, slow garage frame 0) only got 6.1K.
+  1 "SAME TABLE. EVERY CHRISTMAS." (upgrade of 12-01 Thanksgiving: the stool he made breaks under the uncle in year 1, a chair
+  next year, the final year the whole table is his work, uncle laid off "...ARE YOU HIRING?" / "SIT DOWN. EAT FIRST.", post
+  Dec 20-25)
+  2 "HE COULDN'T SWIM AT 8." (upgrade of 12-01 swim: the same pool, AGE 8 -> 24, mocker "BABY FLOATS. HA!", lifeguard
+  rescue, hands back the old arm floats)
+  3 "CRYING OVER A BIRD?" (cardboard ANIMAL HOSPITAL box at AGE 8 smashed by the mocker -> a real clinic in the same spot,
+  2 AM the mocker carries in his limp dog, "BRING HIM IN.")
+  Status: awaiting choice.
+- 2026-12-06 NOVEL pitch (user: the revenge/F2 format is copied a lot; wants something new and more gripping). Mechanics not
+  used by neuron / mindframe / Simply / Varkyn (checked memory + SCRIPT grep):
+  A "HIS AVATAR WAS LEVEL 99." (game HUD on real life: two players, LVL/XP/HP bars in pixel mono, BOSS FIGHT IN 30 DAYS =
+  basketball tryout; hard things give +XP, the gamer levels up only his TV avatar; boss one-shots him "GAME OVER"; the grinder
+  "BOSS DEFEATED"; last line "HIS AVATAR WAS LEVEL 99.") = recommended.
+  B "WHY DID HE LOSE? WATCH AGAIN." (a rewatch puzzle: two identical runners, 400 m -> 0; in the dark back straight with no
+  crowd one eases off for 1 s; photo finish; replay with a red circle "HE SLOWED WHERE NOBODY COULD SEE.").
+  C "ONE COAT. 7 HANDS." (a kindness loop in snow: a red coat passes through 7 people around one block and comes back to the
+  first man at his worst moment; a perfect loop. The umbrella was avoided = the competitor's 80M "be kind" film).
+  Dropped: mirror/reflection that keeps training (close to our pitched "THE MIRROR" and Simply's reflection = potential).
+  Status: awaiting choice.
+- 2026-12-06 more novel pitches (user: anything more gripping?):
+  1 "THE SKIP BUTTON." (a glowing remote "SKIP THE HARD PART"; every press jumps AGE 22 -> 60, skipped moments flash for 0.3 s
+  (his kid's first steps, mom's last birthday); at 60 he is rich in an empty mansion; REWIND is broken; he holds the remote
+  out to the viewer "WOULD YOU PRESS IT?") = recommended.
+  2 "THE HEIST." (a spy-thriller parody inside his phone: he breaks into the app vault where his stolen hours are stored as
+  glowing crystals, NOTIFICATION lasers, a LIKES guard dog, "SCREEN LOCKS IN 0:30", escapes with "3 HOURS" and uses them).
+  3 "LIFE'S RECEIPT." (an old man at a checkout; the receipt prints down the whole screen: hours spent per thing, the time with
+  mom in red; "REFUND?" / "NO REFUNDS."; then he wakes at 25. Risk: text to read).
+  Status: awaiting choice.
+  CHOSEN 2026-12-06: THE SKIP BUTTON. Full script video-ai/SCRIPT-skip-button.md v1.
+  - 21 s, one spot where the room morphs per press: desk -> office -> nursery -> hospital -> marble hall.
+  - Pale-blue ghosts play the skipped moments, tagged FIRST STEPS / HER LAST BIRTHDAY.
+  - AGE 22 -> 60. REWIND shows "NO REWIND". Line "THE HARD PARTS WERE HIS LIFE." at 16 s.
+  - Match-cut loop: old thumb -> young thumb, "WOULD YOU PRESS IT?" again.
+  - Planted CALL MOM note on the lamp.
+  - Status: awaiting approval before build.
+  BUILT 2026-12-06: src/episodes/skip, composition SkipFilm (630 f).
+  - Agents: world / hero+remote / ghosts+family / hud+audio. Audio: audio/make_audio_skip.py -> audio/skip/sfx_only.wav.
+  - Output: out/skip/skip_sfx-only.mp4.
+  - Integrator fixes:
+    - MID camera k 1.4 -> 1.75; BEDSIDE 1.92; WIDE 0.86.
+    - A HOME2 camera (cx 500, 236-276) keeps grandma (x 230) and the boy (to 265) in frame.
+    - MOM_HAND moved to x 600 so the BDAY ghost reads.
+    - Ghost tags get a dark backing and dodge the hero's head.
+  - Deviations from the script: the remote is not thrown (he stabs REWIND and slumps); chair seat height 92.
+  2026-12-06 after the build: the user found it too close to "Money comes back" (same time/regret message) and asked for a different script. The build is kept (not posted).
+  NEXT (2026-12-06): video-ai/SCRIPT-avatar99.md v1 written. Theme = real effort vs virtual levels; not time/regret. 19 s: frame 0 = GAME OVER (frozen climax), TRYOUT IN 30 DAYS countdown, two rooms with a game HUD (LVL / XP / HP, +10 XP pop-ups), coach "NOT YET.", the TV avatar levels up 4 -> 99 in the background (planted), boss fight at the court, "HIS AVATAR WAS LEVEL 99.", GAME OVER match-cut loop. Awaiting approval.
+  2026-12-06: the user rejected "WHO TALKS TO HER FIRST?" (not good enough). Replacement pitched: video-ai/SCRIPT-one-coat.md v1 ("He gave away his coat." -> "It came back.", 18 s, snow street corner, red coat passes old woman -> mother+baby -> homeless man -> lost girl, a fur-coat man soaked by slush, the girl planted at frame 0 brings it back, match-cut loop). Batch for a 3-video build: Avatar 99 + One Coat + Car 3 AM.
+  BUILD STARTED 2026-12-06 (user: build scripts 1 + 3 after a final review): src/episodes/avatar (AvatarFilm 570 f; stacked rooms via LANE_DY translate, court at x 1800-3400, GAME OVER match cut) and src/episodes/car3am (Car3amFilm 510 f; script SCRIPT-car3am.md v2.1). 7 agents in parallel (avatar: world / rooms / court / hud+audio; car3am: world / cast / hud+audio).
+  BUILT 2026-12-06: out/avatar/avatar_sfx-only.mp4 (19 s) and out/car3am/car3am_sfx-only.mp4 (17 s), both sent to the user. Integrator fixes:
+  - avatar: the court -> room cut moved 468 -> 486 so BOSS DEFEATED (463-485, top of frame) reads after the swish; plates hide during the block / drive / shot; ROOMS camera k 1.18, cy 1150; door hoop rimY 1175; the duplicate chips bowl dropped.
+  - car3am: FULL camera cy 1080 -> 970 (windows + road centred, battery clear of the windows).
+  Status: awaiting the user's review.
+  2026-12-06: the user found both builds (avatar, car3am) "not very interesting". Diagnosis: the recent scripts drifted from the channel's proven franchise (feedback-stick-to-formula: one orange-neon YOU vs labelled pressure from mockers, an escalating counter, near silence, a gold breakthrough where the enemies' force becomes his power; Power 190K, Push down 83K, Lift). Pitched 3 in the franchise + Power look:
+  1 "THEY TRIED TO BURY HIM." (mockers shovel labelled dirt LOSER/BROKE/FAILED onto YOU; a DEPTH counter; underground he is a seed growing roots; on the drop he bursts up as a gold tree, the dirt they threw = his soil; the shovellers are lifted on its branches)
+  2 "THEY PULLED HIM BACK." (slingshot: ropes FIRED/DUMPED/BROKE/MOCKED drag YOU back, TENSION % counter, on the drop the band fires him over them into gold; previously only a one-line vignette idea 11-12/11-22, never built)
+  3 "THEY TURNED OFF THE LIGHTS." (mockers switch off lights labelled; the darker it gets the brighter the neon YOU glows, DARKNESS % counter; full dark: he blazes like a star; previously a one-line vignette 11-12)
+  Status: awaiting choice.
+  2026-12-06: the user asked to make all 3 at once, NOT the orange neon figure, keep the white-figure 2.5D style. Full scripts written in video-ai/SCRIPT-franchise3.md (Bury / Slingshot "THEY WERE LOADING HIM." / Lights "STARS NEED THE DARK."), 20 s each, all 6/6. Awaiting approval to build all three in parallel.
+  BUILD STARTED 2026-12-06 (user approved "gen 3 videos"): src/episodes/bury (BuryFilm), sling (SlingFilm), lights (LightsFilm), 600 f each, white-figure 2.5D look, 9 agents (world / cast / hud+audio per film).
+  BUILT 2026-12-06: out/bury/bury_sfx-only.mp4, out/sling/sling_sfx-only.mp4, out/lights/lights_sfx-only.mp4 (20 s each), all sent to the user. Integrator fixes:
+  - lights: MAIN camera k 1.15, cy 1215; all 10 lamps come back on under the 585-590 flash so 599 matches frame 0.
+  - sling: world.pouchAt uses cast.pouchOnBack for t < 300, so the band meets his back when he is down; launch continuity from pouchOnBack(299).
+  - bury: built as is.
+  Status: awaiting the user's review.
+  2026-12-06 SLING v2 (user revision; counts as approval): pullers join one by one (FIRED + BROKE at 0, MOCKED ties on at 102, NOT ENOUGH throws a NOOSE round his neck at 205); far apart with readable labels; the pull gets heavier; DUMPED -> NOT ENOUGH; a new crawl beat 112-195 (his hand an inch from the trunk) before the noose rips him back; new last line "IF LIFE IS PULLING YOU BACK, / IT'S ABOUT TO LAUNCH YOU."; 660 f = 22 s. The 3 sling agents were resumed to rework.
+  2026-12-06: the user found NOT ENOUGH too vague; the noose label is now SELF-DOUBT (outside pressures first, then the one from inside). Optional twist offered: the 4th puller looks like the hero himself.
+  2026-12-06: the user said line 2 "IT'S ABOUT TO LAUNCH YOU." is illogical (pressures pull, the slingshot launches). Changed to "THE HARDER THE PULL, THE FURTHER YOU FLY." (FLY gold), which matches the on-screen TENSION -> DISTANCE counters.
+  2026-12-06: final line 2 per the user = turn the pressures into the push: "USE EVERY PULL TO FLY FURTHER." (FLY FURTHER gold), shown after line 1 "IF LIFE IS PULLING YOU BACK,".
+  2026-12-06: final line 2 = "USE IT AS FUEL TO GO FURTHER." (GO FURTHER gold): use the pulls as motivation to go further.
+  2026-12-06: final end text per the user: L2A "EVERY TIME LIFE DRAGGED YOU BACK," then L2B "THINK OF IT AS FUEL FOR YOUR NEXT LEVEL." (NEXT LEVEL gold, auto-wrapped to 2 rows); the integrator added auto-fit/wrap to sling hud.tsx.
+  BUILT v2 2026-12-06: out/sling/sling_v2_sfx-only.mp4 (22 s), sent. HERO_X crawl keys set to 553 at 195-205 (the hand stops ~x 727, short of the trunk). Awaiting review.
+  2026-12-06: the sling v2 posting kit is in out/sling/post-text.txt (title "They pulled him back. #shorts"; description with the share line; tags; pinned "Which rope is pulling you back right now?") + out/sling/thumbnail.jpg (top HELD BACK, bottom LAUNCHED in gold).
+  2026-12-06 SLING v2.1 (user): the shot must read like a guitar string; the band turns RED with tension and hums; the hero is dragged further back (MAXPULL x 360 at 345, held to 352); SNAP at 352 (stake pop = release); a spring-cosine launch (tl.launchPouch) to the fork at 360; free flight starts with the matching velocity LAUNCH_V. Shared physics added to sling tl.ts; the 3 agents were resumed.
+  BUILT v2.1 2026-12-06: out/sling/sling_v21_sfx-only.mp4 (full quality, 22 s) + sling_v21_phone.mp4 (sent). A smooth Catmull-Rom flight camera (FLY_TRACK in tl.ts) follows cast.heroFlyAt; the pouch is on his back until 360. The thumbnail/post-text from v2 still apply.
+
+- 2026-12-07: user chose "WHO GETS ACROSS?" after the fireworks idea was judged weak. Script video-ai/SCRIPT-across.md v1 (25 s, F1 contest + Simply rocket iteration engine + mirror river): ACTION TAKER rafts #1-#7 (sinks / spins / flips / sail rips / leaks halfway / a log rams #6 at 3/4), #7 built from the parts of the failures crosses to the gold city; PERFECTIONIST blueprints v.1-v.47 (the perfect one blows away and floats like a raft); OVERTHINKER toe in the water ("TOO COLD.", "WHAT IF I SINK?"); COPYCAT copies the raft that just failed and fails the same way. Awaiting approval.
+  v2 2026-12-07 (user: only ACTION TAKER + PERFECTIONIST, one setting, close to the rocket film): a night harbour on a mirror river; the perfectionist polishes a giant yacht every beat; rafts #1-#7; at the end the untested perfect yacht sinks straight down at the dock; "PERFECT." then "PERFECT NEVER LEFT THE DOCK."; 22 s. v1 kept as SCRIPT-across-v1.md. Awaiting approval.
+  v3 2026-12-07 (user: stronger action): every beat is a violent physical action (frame 0 sprint + leap, #1 splits, #2 whirlpool fling, #3 wave flips it over him, #4 the sail lifts him then rips, #5 three leaks plugged with his hands and foot, #6 a storm log rams it and it explodes, he crawls onto the dock, crowbar + night hammering, #7 storm crossing smashes the log, gold); the perfectionist shields the yacht with his body / umbrella; the yacht nose-dives with him on it. v2 kept as SCRIPT-across-v2.md.
+
+- 2026-12-07: the user rejected all the alternatives (planes / train / diver / creator / guitar / CV) and wants the competitor's ROCKET kept but LOGICAL. Pitched video-ai/SCRIPT-rocket.md v1 "EVERY CRASH WAS A LESSON." (25 s): LAUNCH WINDOW 30 -> 0 days; each test fails for one visible reason and the next adds exactly that fix (#1 fizzle -> FUEL, #2 spins -> FINS, #3 bursts -> BODY, #4 tips over -> BALANCE (the plant), #5 smashes -> CHUTE, #6 safe but too low); a whiteboard checklist ticks; #7 combines all and reaches the moon; the untested perfect rocket tips over exactly like #4. Look v3; a look-test still first.
+
+- 2026-12-07: the user dropped rockets entirely and wants ROBOTS in ONE continuous setting like the competitor. Pitched video-ai/SCRIPT-robot.md v1 "EVERY FALL FIXED SOMETHING." (25 s): a school robotics contest hall, mirror floor, a 12-step staircase to a gold trophy (the goal), the screen CONTEST IN 7 DAYS; cardboard robots #1-#6 tested on the real stairs, each with one visible failure + fix (FEET / WIRES / KNEES / BALANCE / COOLING / GRIP on a whiteboard); #6 reaches the trophy but drops it (misdirect); #7 built from the parts that worked; contest: the untested chrome robot dashes ahead, then tips over at step 4 (test #4's flaw) and shatters; #7 brings the trophy down. Awaiting approval, then a look-test still.
+  2026-12-07: user asked for something better than the robot. Pitched "999 SHOTS" (two photographers on a rainy night rooftop; a cheap old camera vs a giant pro lens; SHOTS 1 -> 999 with funny misses; shot #999 freezes lightning hitting the tower = the iconic photo; the perfectionist waits for perfect light and presses the shutter after the storm on an empty sky).
+
+- 2026-12-07 APPROVED + BUILD: "999 SHOTS" (video-ai/SCRIPT-999shots.md FINAL, 22 s): two photographers on a stormy rooftop; previews of bad shots (smear / black / rain / pigeon / no bolt / tilted); CARD FULL dip; the #999 bolt hits the tower spire -> a full-screen photo freeze with a gold rim + "IT TOOK 998 BAD SHOTS."; the perfectionist presses after the storm: empty sky. Look v3 + a mirror floor. src/episodes/shots (ShotsFilm), 3 agents (world / cast / hud+audio).
+  BUILT 2026-12-07: out/shots/shots_sfx-only.mp4 (22 s, full quality) + shots_phone.mp4 (19.8 MB). The first film in Look v3 (colour storm city, dense roof, mirror floor, a full-screen #999 photo freeze). Awaiting review. SendUserFile was unavailable in this session; paths were given.
+
+- 2026-12-07: the user wants ACTION TAKER + PERFECTIONIST both inside a MAZE trying to get out. Pitched "THE MAZE": a hedge maze at sunset, a clock tower GATE CLOSES IN 30:00; AT tries corridors, marks dead ends with chalk X #1-#6, learns the right-hand rule, sees the exit light through the hedge at a dead end (misdirect), gets out; PERFECTIONIST sits in the centre gazebo drawing the perfect route v.1-v.12, climbs to look over the walls, then runs his perfect plan straight into a dead end; he finds the chalk arrows and follows them out as the gate closes; "HIS WRONG TURNS BECAME THE MAP." (alternative harsh ending: he stays locked in). Awaiting the user.
+  2026-12-07: user OK on THE MAZE (warm ending). Reviewed for comprehension -> video-ai/SCRIPT-maze.md v1 (25 s): exit + clock tower at the TOP of the frame, a 7x9 hedge maze from a high 3/4 camera, the first chalk X as a close insert, the right-hand method shown as a continuous chalk line dragged along the right hedge (the method = the map), notebook inserts PERFECT ROUTE v.1-v.12, the paper route overlay failing, a final top-down showing the line + X's, "HIS WRONG TURNS BECAME THE MAP.". Awaiting approval to build.
+  BUILD STARTED 2026-12-07 (user: gen with many agents): src/episodes/maze (MazeFilm 750 f). The maze was generated by the integrator (seed search: 7x9, right-hand route with 5 dead ends, the misdirect dead end next to the gate) -> mazeData.ts (WALLS, AT_KEYS, CHALK_KEYS, X_MARKS, MISDIRECT, P_KEYS, P_PAPER). Per-row depth order in scene.tsx. 6 agents: world / map / cast-AT / cast-P / hud / audio. The story was adjusted to the real maze: the "back to the centre" beat became confused at the junction; the perfectionist's paper route ends at the dead end already marked X #2.
+  BUILT 2026-12-08: out/maze/maze_sfx-only.mp4 + maze_phone.mp4 (25 s). Integration lessons: HEDGE_H 150 hid the 130 px figures (row depth only 94 px) -> 105; floor labels must be drawn on a top layer after all hedges (PLabel/ATLabel); both figures starting in one cell crowd frame 0 -> offset the bench; gate-hold beat needs its own camera push (538-604, k 1.55). Awaiting the user's review.
